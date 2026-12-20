@@ -46,6 +46,6 @@ Writing and Gallery appear when `posts` or `gallery` has content.
 
 When replacing the résumé PDF, update the first-page image referenced by `resumePreview` too.
 
-Store each certificate PDF and preview image in `assets/certificates/cybersecurity/`, `assets/certificates/data-analyst/`, or `assets/certificates/programming/`. Then add a `certificates` entry with its `title`, PDF `url`, and preview `image` in `index.html`. The folder in the PDF path determines the section. Use paths relative to `index.html`, including capitalization and spaces exactly as stored.
+Store each certificate PDF, full-size WebP, and WebP thumbnail in `assets/certificates/cybersecurity/`, `assets/certificates/data-analyst/`, or `assets/certificates/programming/`. Add a `certificates` entry with its `title`, PDF `url`, full-size `image`, and `thumbnail` (up to 216 × 162 pixels). The folder in the PDF path determines the section. Use paths relative to `index.html`, including capitalization and spaces exactly as stored.
 
-Store badge images in `assets/badges/` and add a `badges` entry in `index.html` for each badge. Use `title` for the badge name, `meta` for the issuer and date, `image` for the image path, and `url` for the credential link if available.
+Store badge WebP images and thumbnails in `assets/badges/`. Add a `badges` entry with its `title`, `meta`, full-size `image`, `thumbnail` (up to 112 × 112 pixels), and credential `url` when available.
