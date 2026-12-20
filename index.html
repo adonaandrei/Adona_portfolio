@@ -4,10 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Andrei Joshua A. Adona's IT portfolio featuring software and data projects, research, and certifications in programming, analytics, cybersecurity, and networking.">
-  <title>IT portfolio</title>
+  <title>Portfolio · Andrei Adona</title>
   <link rel="icon" type="image/webp" sizes="64x64" href="assets/profile/favicon.webp">
 
-  <!-- EDIT YOUR CONTENT HERE. Keep this file beside an assets/ folder for photos and PDFs.
+  <!-- Keep this hint in sync with portfolio.photo. -->
+  <link rel="preload" href="assets/profile/ADONA2X2.webp" as="image" fetchpriority="high">
+
+  <!-- EDIT YOUR PROFILE HERE. For projects and skills, find Object.assign(portfolio, below.
        Remove the // before an example row to use it. Duplicate rows to add more entries.
        The preview labels disappear as you fill in each section. -->
   <script>
@@ -17,347 +20,7 @@
       initials: "AA",
       role: "Information Technology Student",
       bio: "I’m a BS Information Technology student based in Bacoor City, Cavite. My projects include data dashboards, a web-based inventory system, and an Android app. My certifications and training span programming, data analytics, cybersecurity, and networking.\n\nI’m open to IT internship opportunities and expect to be available for a 600-hour placement starting in early January 2027, subject to my school’s schedule. I prefer on-site work and am open to hybrid or remote arrangements.",
-      photo: "assets/profile/ADONA2X2.webp",
-      education: [
-        {
-          title: "BS Information Technology",
-          meta: 'Eulogio "Amang" Rodriguez Institute of Science and Technology · Sampaloc, Manila · Expected 2027',
-          description: "Coursework includes Practical Data Science, Business Analytics, Database Management Systems I and II, Quantitative Methods, and Information Management."
-        },
-        {
-          title: "Science, Technology, Engineering, and Mathematics (STEM)",
-          meta: "Angono National High School · Angono, Rizal · 2023",
-          description: "Graduated with High Honors and a general average of 95. Coursework included Statistics and Probability, Practical Research 1 and 2, Basic Calculus, and Research/Capstone."
-        }
-      ],
-      resume: "assets/resume/Adona_Resume.pdf",
-      resumePreview: "assets/resume/Adona_Resume_preview.webp",
-      email: "adonaandrei92@gmail.com",
-      github: "https://github.com/adonaandrei",
-      linkedin: "https://www.linkedin.com/in/adonaandrei",
-      credly: "https://www.credly.com/users/andrei-joshua-adona",
-      skills: [
-        { label: "Data analysis", items: ["pandas", "NumPy", "Matplotlib", "Seaborn", "Exploratory data analysis", "Data profiling", "Data cleaning", "Data validation"] },
-        { label: "Databases", items: ["SQL", "PostgreSQL", "MySQL", "Joins", "Subqueries", "CTEs", "Window functions", "Data modeling"] },
-        { label: "Business intelligence", items: ["Power BI", "DAX", "Data visualization", "Dashboard development"] },
-        { label: "Microsoft Excel", items: ["PivotTables", "XLOOKUP", "VLOOKUP", "SUMIFS", "Data cleaning"] },
-        { label: "Programming", items: ["Python", "C++", "PHP"] },
-        { label: "Cybersecurity", items: ["Cybersecurity fundamentals", "Endpoint security", "Cyber threat management"] },
-        { label: "Networking", items: ["IPv4", "IPv6", "Subnetting", "VLANs"] },
-        { label: "Development tools", items: ["Jupyter Notebook", "Git", "GitHub", "VS Code"] }
-      ],
-      projects: [
-        {
-          title: "Online Payment Fraud Analysis",
-          icon: "shield-alert",
-          meta: "2026",
-          description: "Profiled 590,540 payments, validated a PostgreSQL join to preserve one row per payment, and built a two-page Power BI report. In an eight-week backtest, product-relative ranking surfaced 55 fraud cases versus 15 at the same review capacity. Product C had the highest reference-period fraud rate at 11.29%.",
-          tags: ["Python", "pandas", "PostgreSQL", "Power BI"],
-          url: "https://github.com/adonaandrei/online_payment_fraud_analysis"
-        },
-        {
-          title: "SaaS Churn Analysis",
-          meta: "2026",
-          description: "Explored churn across plan, billing, support, and usage in 2,800 synthetic SaaS records. Built a two-page Power BI dashboard and identified a 24.1-percentage-point difference in churn share between accounts with one and two failed payments. Proposed a payment recovery experiment.",
-          tags: ["Python", "pandas", "Seaborn", "Power BI", "DAX"],
-          url: "https://github.com/adonaandrei/saas-churn-analytics"
-        },
-        {
-          title: "AgriSim",
-          image: "assets/projects/Picsart_26-04-27_13-20-49-374.webp",
-          imageAlt: "AgriSim logo surrounded by vegetables",
-          description: "Developed an Android learning tool for sustainable school gardens. Students can practice virtual planting, browse a plant book, and explore resources on garden preparation and tools.",
-          tags: ["Android", "Educational simulation"],
-          url: "https://github.com/adonaandrei/AgriSim"
-        },
-        {
-          title: "Online Book Ordering, Sales and Inventory Management System",
-          image: "assets/projects/online-book-ordering.webp",
-          imageAlt: "Illustration of books, a laptop, and a bookshop",
-          meta: "2025",
-          description: "Designed a five-entity MySQL database and documented the system with data and process diagrams. Implemented data validation and database operations across four user roles, then built a PHP reporting module with a JSON API for orders and sales by date and payment method.",
-          tags: ["PHP", "MySQL", "Database design", "JSON API"],
-          url: "https://github.com/adonaandrei/online_book_ordering_sales_and_inventory_management_system"
-        }
-      ],
-      experience: [
-        {
-          title: "Student Success Prediction",
-          meta: "Research leadership",
-          description: "Led the research project and authored the manuscript in IEEE format."
-        },
-        {
-          title: "Agri-Sim",
-          meta: "Research leadership · Android development",
-          description: "Led the research project, authored sections I–III of the manuscript, and independently developed the Android app."
-        }
-      ],
-      certificates: [
-        {
-          title: "Endpoint Security",
-          meta: "Cisco Networking Academy · Dec 14, 2026",
-          image: "assets/certificates/cybersecurity/Endpoint_Security_certificate_adona-aj-bsinfotech-gmail-com_1ebc6458-73c7-48c8-8eb9-04aba779d9f3.webp",
-          thumbnail: "assets/certificates/cybersecurity/Endpoint_Security_certificate_adona-aj-bsinfotech-gmail-com_1ebc6458-73c7-48c8-8eb9-04aba779d9f3-thumb.webp",
-          url: "assets/certificates/cybersecurity/Endpoint_Security_certificate_adona-aj-bsinfotech-gmail-com_1ebc6458-73c7-48c8-8eb9-04aba779d9f3.pdf"
-        },
-        {
-          title: "Cyber Threat Management",
-          meta: "Cisco Networking Academy · Dec 13, 2026",
-          image: "assets/certificates/cybersecurity/Cyber_Threat_Management_certificate_adona-aj-bsinfotech-gmail-com_843d62a6-37de-4c18-9bf6-7975a1fb5995 (1).webp",
-          thumbnail: "assets/certificates/cybersecurity/Cyber_Threat_Management_certificate_adona-aj-bsinfotech-gmail-com_843d62a6-37de-4c18-9bf6-7975a1fb5995 (1)-thumb.webp",
-          url: "assets/certificates/cybersecurity/Cyber_Threat_Management_certificate_adona-aj-bsinfotech-gmail-com_843d62a6-37de-4c18-9bf6-7975a1fb5995 (1).pdf"
-        },
-        {
-          title: "Introduction to Cybersecurity",
-          meta: "Cisco Networking Academy · Dec 12, 2026",
-          image: "assets/certificates/cybersecurity/Introduction_to_Cybersecurity_certificate_adona-aj-bsinfotech-gmail-com_d7340bfb-fbce-4d0e-ad74-1bffea5372b9.webp",
-          thumbnail: "assets/certificates/cybersecurity/Introduction_to_Cybersecurity_certificate_adona-aj-bsinfotech-gmail-com_d7340bfb-fbce-4d0e-ad74-1bffea5372b9-thumb.webp",
-          url: "assets/certificates/cybersecurity/Introduction_to_Cybersecurity_certificate_adona-aj-bsinfotech-gmail-com_d7340bfb-fbce-4d0e-ad74-1bffea5372b9.pdf"
-        },
-        {
-          title: "Fortinet Certified Fundamentals in Cybersecurity",
-          meta: "Fortinet · Jun 12, 2026",
-          image: "assets/certificates/cybersecurity/ADONA_Fortinet Certified Fundamentals in Cybersecurity.webp",
-          thumbnail: "assets/certificates/cybersecurity/ADONA_Fortinet Certified Fundamentals in Cybersecurity-thumb.webp",
-          url: "assets/certificates/cybersecurity/ADONA_Fortinet Certified Fundamentals in Cybersecurity.pdf"
-        },
-        {
-          title: "VLAN Fundamentals",
-          meta: "Tech Academy · Jan 16, 2026",
-          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (2).webp",
-          thumbnail: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (2)-thumb.webp",
-          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (2).pdf"
-        },
-        {
-          title: "IPv6 Fundamentals",
-          meta: "Tech Academy · Jan 16, 2026",
-          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A.Adona for _Completion Certificate Request_.webp",
-          thumbnail: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A.Adona for _Completion Certificate Request_-thumb.webp",
-          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A.Adona for _Completion Certificate Request_.pdf"
-        },
-        {
-          title: "Subnetting Fundamentals",
-          meta: "Tech Academy · Jan 14, 2026",
-          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (1).webp",
-          thumbnail: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (1)-thumb.webp",
-          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (1).pdf"
-        },
-        {
-          title: "IPv4 Fundamentals",
-          meta: "Tech Academy · Jan 12, 2026",
-          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_.webp",
-          thumbnail: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_-thumb.webp",
-          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_.pdf"
-        },
-        {
-          title: "Python Data Associate",
-          meta: "DataCamp · Nov 8, 2026",
-          image: "assets/certificates/data-analyst/PDA0012751594241 (1).webp",
-          thumbnail: "assets/certificates/data-analyst/PDA0012751594241 (1)-thumb.webp",
-          url: "assets/certificates/data-analyst/PDA0012751594241 (1).pdf"
-        },
-        {
-          title: "AI Fundamentals",
-          meta: "DataCamp · Nov 7, 2026",
-          image: "assets/certificates/data-analyst/AIF0024155956004.webp",
-          thumbnail: "assets/certificates/data-analyst/AIF0024155956004-thumb.webp",
-          url: "assets/certificates/data-analyst/AIF0024155956004.pdf"
-        },
-        {
-          title: "Data Governance Fundamentals",
-          meta: "DataCamp · Nov 7, 2026",
-          image: "assets/certificates/data-analyst/DG0022420303284 (1).webp",
-          thumbnail: "assets/certificates/data-analyst/DG0022420303284 (1)-thumb.webp",
-          url: "assets/certificates/data-analyst/DG0022420303284 (1).pdf"
-        },
-        {
-          title: "Data Literacy",
-          meta: "DataCamp · Nov 5, 2026",
-          image: "assets/certificates/data-analyst/DL0037037483069 (1).webp",
-          thumbnail: "assets/certificates/data-analyst/DL0037037483069 (1)-thumb.webp",
-          url: "assets/certificates/data-analyst/DL0037037483069 (1).pdf"
-        },
-        {
-          title: "SQL Associate",
-          meta: "DataCamp · Nov 5, 2026",
-          image: "assets/certificates/data-analyst/SQA0019124129626 (1).webp",
-          thumbnail: "assets/certificates/data-analyst/SQA0019124129626 (1)-thumb.webp",
-          url: "assets/certificates/data-analyst/SQA0019124129626 (1).pdf"
-        },
-        {
-          title: "Associate Data Analyst",
-          meta: "DataCamp · Nov 4, 2026",
-          image: "assets/certificates/data-analyst/DAA0012228571109 (1).webp",
-          thumbnail: "assets/certificates/data-analyst/DAA0012228571109 (1)-thumb.webp",
-          url: "assets/certificates/data-analyst/DAA0012228571109 (1).pdf"
-        },
-        {
-          title: "Data Analytics Essentials",
-          meta: "Cisco Networking Academy · Oct 27, 2026",
-          image: "assets/certificates/data-analyst/Data_Analytics_Essentials_certificate_adona-aj-bsinfotech-gmail-com_25179e5d-e721-4c4b-95d1-ec1c55e72f6b.webp",
-          thumbnail: "assets/certificates/data-analyst/Data_Analytics_Essentials_certificate_adona-aj-bsinfotech-gmail-com_25179e5d-e721-4c4b-95d1-ec1c55e72f6b-thumb.webp",
-          url: "assets/certificates/data-analyst/Data_Analytics_Essentials_certificate_adona-aj-bsinfotech-gmail-com_25179e5d-e721-4c4b-95d1-ec1c55e72f6b.pdf"
-        },
-        {
-          title: "Programming for Intermediate Users Using Python",
-          meta: "DICT · Dec 31, 2024",
-          image: "assets/certificates/programming/user-certificate-ca581f45-23dd-43b4-b6e9-74a4f8eb02d8.webp",
-          thumbnail: "assets/certificates/programming/user-certificate-ca581f45-23dd-43b4-b6e9-74a4f8eb02d8-thumb.webp",
-          url: "assets/certificates/programming/user-certificate-ca581f45-23dd-43b4-b6e9-74a4f8eb02d8.pdf"
-        },
-        {
-          title: "CS107: C++ Programming",
-          meta: "Saylor Academy · Jul 6, 2024",
-          image: "assets/certificates/programming/c++ 6328899622AA (1).webp",
-          thumbnail: "assets/certificates/programming/c++ 6328899622AA (1)-thumb.webp",
-          url: "assets/certificates/programming/c++ 6328899622AA (1).pdf"
-        },
-        {
-          title: "Programming for Beginners Using Python",
-          meta: "DICT · Mar 21, 2024",
-          image: "assets/certificates/programming/certificate.webp",
-          thumbnail: "assets/certificates/programming/certificate-thumb.webp",
-          url: "assets/certificates/programming/certificate.pdf"
-        },
-      ],
-      badges: [
-        {
-          title: "Endpoint Security",
-          meta: "Cisco · Dec 14, 2026",
-          image: "assets/badges/endpoint-security.webp",
-          thumbnail: "assets/badges/endpoint-security-thumb.webp",
-          url: "https://www.credly.com/badges/fe80ed36-5691-462d-a66a-ed2702079e80"
-        },
-        {
-          title: "Cyber Threat Management",
-          meta: "Cisco · Dec 13, 2026",
-          image: "assets/badges/cyber-threat-management.webp",
-          thumbnail: "assets/badges/cyber-threat-management-thumb.webp",
-          url: "https://www.credly.com/badges/13315864-ca97-4e3f-b4ff-3bcd7c281af1"
-        },
-        {
-          title: "Introduction to Cybersecurity",
-          meta: "Cisco · Dec 12, 2026",
-          image: "assets/badges/introduction-to-cybersecurity.webp",
-          thumbnail: "assets/badges/introduction-to-cybersecurity-thumb.webp",
-          url: "https://www.credly.com/badges/016c2f80-5dfa-4499-858b-a0c5efaefc06"
-        },
-        {
-          title: "Python Data Associate",
-          meta: "DataCamp · Nov 8, 2026",
-          image: "assets/badges/Python Data Associate - Badge with outline.webp",
-          thumbnail: "assets/badges/Python Data Associate - Badge with outline-thumb.webp",
-          url: "assets/certificates/data-analyst/PDA0012751594241 (1).pdf"
-        },
-        {
-          title: "AI Fundamentals",
-          meta: "DataCamp · Nov 7, 2026",
-          image: "assets/badges/datacamp-ai-fundamentals.webp",
-          thumbnail: "assets/badges/datacamp-ai-fundamentals-thumb.webp",
-          url: "https://www.datacamp.com/skill-verification/AIF0024155956004"
-        },
-        {
-          title: "Data Governance Fundamentals",
-          meta: "DataCamp · Nov 7, 2026",
-          image: "assets/badges/datacamp-data-governance-fundamentals.webp",
-          thumbnail: "assets/badges/datacamp-data-governance-fundamentals-thumb.webp",
-          url: "https://www.datacamp.com/skill-verification/DG0022420303284"
-        },
-        {
-          title: "SQL Associate",
-          meta: "DataCamp · Nov 5, 2026",
-          image: "assets/badges/SQL Associate - badge with outline.webp",
-          thumbnail: "assets/badges/SQL Associate - badge with outline-thumb.webp",
-          url: "assets/certificates/data-analyst/SQA0019124129626 (1).pdf"
-        },
-        {
-          title: "Data Literacy",
-          meta: "DataCamp · Nov 5, 2026",
-          image: "assets/badges/datacamp-data-literacy.webp",
-          thumbnail: "assets/badges/datacamp-data-literacy-thumb.webp",
-          url: "https://www.datacamp.com/skill-verification/DL0037037483069"
-        },
-        {
-          title: "Data Analyst Associate",
-          meta: "DataCamp · Nov 4, 2026",
-          image: "assets/badges/DA Associate - badge with outline.webp",
-          thumbnail: "assets/badges/DA Associate - badge with outline-thumb.webp",
-          url: "assets/certificates/data-analyst/DAA0012228571109 (1).pdf"
-        },
-        {
-          title: "Data Analytics Essentials",
-          meta: "Cisco · Oct 27, 2026",
-          image: "assets/badges/data-analytics-essentials.webp",
-          thumbnail: "assets/badges/data-analytics-essentials-thumb.webp",
-          url: "https://www.credly.com/badges/34185b3d-d427-449d-ae3d-63dfa8217261"
-        },
-        {
-          title: "Technical Introduction to Cybersecurity 3.0",
-          meta: "Fortinet · Jun 13, 2026",
-          image: "assets/badges/technical-introduction-to-cybersecurity.webp",
-          thumbnail: "assets/badges/technical-introduction-to-cybersecurity-thumb.webp",
-          url: "https://www.credly.com/badges/6bd7a680-b77f-428b-a9ff-0636aca8cd39"
-        },
-        {
-          title: "Fortinet Certified Fundamentals Cybersecurity",
-          meta: "Fortinet · Jun 12, 2026",
-          image: "assets/badges/fortinet-certified-fundamentals-cybersecurity.webp",
-          thumbnail: "assets/badges/fortinet-certified-fundamentals-cybersecurity-thumb.webp",
-          url: "https://www.credly.com/badges/57ad1727-ebf1-40d6-b77f-57cbc84ae3e6"
-        },
-        {
-          title: "Fortinet NSE 1 Certified in Cybersecurity",
-          meta: "Fortinet · Jun 12, 2026",
-          image: "assets/badges/fortinet-nse-1-cybersecurity.webp",
-          thumbnail: "assets/badges/fortinet-nse-1-cybersecurity-thumb.webp",
-          url: "https://www.credly.com/badges/579ce790-52fc-4398-8715-712c7f8b5d2a"
-        },
-        {
-          title: "Fortinet NSE 2 Certified in Cybersecurity",
-          meta: "Fortinet · Jun 12, 2026",
-          image: "assets/badges/fortinet-nse-2-cybersecurity.webp",
-          thumbnail: "assets/badges/fortinet-nse-2-cybersecurity-thumb.webp",
-          url: "https://www.credly.com/badges/eaf217c6-1ad3-484b-b60e-2f232e09234a"
-        },
-        {
-          title: "Getting Started in Cybersecurity 3.0",
-          meta: "Fortinet · Jun 12, 2026",
-          image: "assets/badges/getting-started-in-cybersecurity.webp",
-          thumbnail: "assets/badges/getting-started-in-cybersecurity-thumb.webp",
-          url: "https://www.credly.com/badges/a851a69f-f631-49ef-8f03-a0d768fd6971"
-        },
-        {
-          title: "Introduction to the Threat Landscape 3.0",
-          meta: "Fortinet · Jun 11, 2026",
-          image: "assets/badges/introduction-to-the-threat-landscape.webp",
-          thumbnail: "assets/badges/introduction-to-the-threat-landscape-thumb.webp",
-          url: "https://www.credly.com/badges/1200708d-0ff8-4665-a154-5626ea4ddcc5"
-        },
-      ],
-      posts: [
-        // { title: "Article title", meta: "Publication date", description: "Short summary.", url: "https://example.com/article" },
-      ],
-      gallery: [
-        // { image: "assets/gallery.webp", thumbnail: "assets/gallery-thumb.webp", imageAlt: "Describe the image", caption: "Photo caption" },
-      ],
-      showGitHubActivity: false,
-      activity: {
-        // Public GitHub contribution snapshot from December 20, 2026.
-        "2025-04-07": 2,
-        "2025-04-22": 3,
-        "2025-04-29": 2,
-        "2025-05-08": 2,
-        "2025-07-02": 2,
-        "2026-11-10": 2,
-        "2026-11-16": 4,
-        "2026-11-17": 1,
-        "2026-11-22": 1,
-        "2026-11-25": 3,
-        "2026-11-30": 3,
-        "2026-12-02": 2,
-        "2026-12-19": 2,
-        "2026-12-20": 4
-      }
+      photo: "assets/profile/ADONA2X2.webp"
     };
     try {
       const savedTheme = localStorage.getItem("andrei-portfolio-theme");
@@ -368,7 +31,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;family=Source+Serif+4:wght@400..600&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;family=Source+Serif+4:wght@400..600&amp;display=swap" rel="preload" as="style" onload="this.onload=null; this.rel='stylesheet'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&amp;family=Geist+Mono:wght@400..600&amp;family=Source+Serif+4:wght@400..600&amp;display=swap" rel="stylesheet"></noscript>
   <style>
     :root {
@@ -711,7 +374,7 @@
   <header class="sidebar" id="sidebar">
     <div class="top-row">
       <a class="brand" href="#home">
-        <span class="brand-name" id="brand-name">Your name</span>
+        <span class="brand-name" id="brand-name"></span>
       </a>
       <div class="mobile-tools">
         <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to light theme">
@@ -743,9 +406,87 @@
           <div class="section-head"><h2 class="section-label" id="about-label"><span class="num">01</span> — About</h2></div>
           <div class="profile">
             <div id="portrait" class="portrait"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></div>
-            <div><h1 class="name" id="name">Your name</h1><p class="role" id="role">Your role or specialty</p></div>
+            <div><h1 class="name" id="name"></h1><p class="role" id="role"></p></div>
           </div>
-          <p class="bio" id="bio">A short introduction about you and the kind of IT work you want to do.</p>
+          <p class="bio" id="bio"></p>
+          <script>
+    const byId = id => document.getElementById(id);
+    const svgNS = "http://www.w3.org/2000/svg";
+
+    function el(tag, className = "", value = "") {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (value) node.textContent = value;
+      return node;
+    }
+
+    function setChildren(parent, ...children) {
+      parent.textContent = "";
+      parent.append(...children);
+    }
+
+    function icon(name) {
+      const svg = document.createElementNS(svgNS, "svg");
+      svg.setAttribute("class", "icon");
+      svg.setAttribute("aria-hidden", "true");
+      const use = document.createElementNS(svgNS, "use");
+      use.setAttribute("href", "#i-" + name);
+      svg.append(use);
+      return svg;
+    }
+
+    // Supports ordinary https links and local files such as assets/certificates/data-analyst/course.pdf.
+    function fileOrWeb(value) {
+      if (typeof value !== "string") return "";
+      const path = value.trim();
+      if (!path || /[\u0000-\u001f\\]/.test(path)) return "";
+      if (/^https?:\/\//i.test(path)) {
+        try { return new URL(path).href; } catch { return ""; }
+      }
+      if (/^(?:[a-z][a-z\d+.-]*:|\/|[?#])/i.test(path)) return "";
+      const pathname = path.split(/[?#]/, 1)[0];
+      return /\.[a-z\d]{1,12}$/i.test(pathname) ? path : "";
+    }
+
+    function emailAddress(value) {
+      const address = (value || "").trim();
+      const input = el("input");
+      input.type = "email";
+      input.value = address;
+      return address && !/[\r\n?#]/.test(address) && input.validity.valid ? address : "";
+    }
+
+    function link(label, href, className, iconName) {
+      const node = el("a", className, label);
+      node.href = href;
+      if (iconName) node.append(icon(iconName));
+      return node;
+    }
+
+    function fillImage(box, source, alt, eager = false) {
+      const src = fileOrWeb(source);
+      if (!src) return;
+      const image = el("img");
+      image.alt = alt || "";
+      image.loading = eager ? "eager" : "lazy";
+      image.decoding = "async";
+      const fallback = [...box.childNodes];
+      image.addEventListener("error", () => setChildren(box, ...fallback), { once: true });
+      setChildren(box, image);
+      image.src = src;
+    }
+
+    const owner = portfolio.name.trim();
+    const brand = portfolio.shortName.trim() || owner;
+    if (owner || brand) byId("brand-name").textContent = owner || brand;
+    if (owner) {
+      byId("name").textContent = owner;
+    }
+    if (portfolio.role) byId("role").textContent = portfolio.role;
+    if (portfolio.bio) byId("bio").textContent = portfolio.bio;
+    if (portfolio.initials) byId("portrait").textContent = portfolio.initials;
+    fillImage(byId("portrait"), portfolio.photo, owner ? "Portrait of " + owner : "Profile photo", true);
+          </script>
           <div class="actions">
             <a class="button solid" href="#projects">View projects<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
             <a class="button" href="#resume"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg>Résumé</a>
@@ -835,85 +576,352 @@
     <figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption" hidden></figcaption></figure>
   </dialog>
   <script>
-    const byId = id => document.getElementById(id);
-    const svgNS = "http://www.w3.org/2000/svg";
-
-    function el(tag, className = "", value = "") {
-      const node = document.createElement(tag);
-      if (className) node.className = className;
-      if (value) node.textContent = value;
-      return node;
-    }
-
-    function setChildren(parent, ...children) {
-      parent.textContent = "";
-      parent.append(...children);
-    }
-
-    function icon(name) {
-      const svg = document.createElementNS(svgNS, "svg");
-      svg.setAttribute("class", "icon");
-      svg.setAttribute("aria-hidden", "true");
-      const use = document.createElementNS(svgNS, "use");
-      use.setAttribute("href", "#i-" + name);
-      svg.append(use);
-      return svg;
-    }
-
-    // Supports ordinary https links and local files such as assets/certificates/data-analyst/course.pdf.
-    function fileOrWeb(value) {
-      if (typeof value !== "string") return "";
-      const path = value.trim();
-      if (!path || /[\u0000-\u001f\\]/.test(path)) return "";
-      if (/^https?:\/\//i.test(path)) {
-        try { return new URL(path).href; } catch { return ""; }
+    // The rest of the editable portfolio data follows the initial profile.
+    Object.assign(portfolio, {
+      education: [
+        {
+          title: "BS Information Technology",
+          meta: 'Eulogio "Amang" Rodriguez Institute of Science and Technology · Sampaloc, Manila · Expected 2027',
+          description: "Coursework includes Practical Data Science, Business Analytics, Database Management Systems I and II, Quantitative Methods, and Information Management."
+        },
+        {
+          title: "Science, Technology, Engineering, and Mathematics (STEM)",
+          meta: "Angono National High School · Angono, Rizal · 2023",
+          description: "Graduated with High Honors and a general average of 95. Coursework included Statistics and Probability, Practical Research 1 and 2, Basic Calculus, and Research/Capstone."
+        }
+      ],
+      resume: "assets/resume/Adona_Resume.pdf",
+      resumePreview: "assets/resume/Adona_Resume_preview.webp",
+      email: "adonaandrei92@gmail.com",
+      github: "https://github.com/adonaandrei",
+      linkedin: "https://www.linkedin.com/in/adonaandrei",
+      credly: "https://www.credly.com/users/andrei-joshua-adona",
+      skills: [
+        { label: "Data analysis", items: ["pandas", "NumPy", "Matplotlib", "Seaborn", "Exploratory data analysis", "Data profiling", "Data cleaning", "Data validation"] },
+        { label: "Databases", items: ["SQL", "PostgreSQL", "MySQL", "Joins", "Subqueries", "CTEs", "Window functions", "Data modeling"] },
+        { label: "Business intelligence", items: ["Power BI", "DAX", "Data visualization", "Dashboard development"] },
+        { label: "Microsoft Excel", items: ["PivotTables", "XLOOKUP", "VLOOKUP", "SUMIFS", "Data cleaning"] },
+        { label: "Programming", items: ["Python", "C++", "PHP"] },
+        { label: "Cybersecurity", items: ["Cybersecurity fundamentals", "Endpoint security", "Cyber threat management"] },
+        { label: "Networking", items: ["IPv4", "IPv6", "Subnetting", "VLANs"] },
+        { label: "Development tools", items: ["Jupyter Notebook", "Git", "GitHub", "VS Code"] }
+      ],
+      projects: [
+        {
+          title: "Online Payment Fraud Analysis",
+          icon: "shield-alert",
+          meta: "2026",
+          description: "Profiled 590,540 payments, validated a PostgreSQL join to preserve one row per payment, and built a two-page Power BI report. In an eight-week backtest, product-relative ranking surfaced 55 fraud cases versus 15 at the same review capacity. Product C had the highest reference-period fraud rate at 11.29%.",
+          tags: ["Python", "pandas", "PostgreSQL", "Power BI"],
+          url: "https://github.com/adonaandrei/online_payment_fraud_analysis"
+        },
+        {
+          title: "SaaS Churn Analysis",
+          meta: "2026",
+          description: "Explored churn across plan, billing, support, and usage in 2,800 synthetic SaaS records. Built a two-page Power BI dashboard and identified a 24.1-percentage-point difference in churn share between accounts with one and two failed payments. Proposed a payment recovery experiment.",
+          tags: ["Python", "pandas", "Seaborn", "Power BI", "DAX"],
+          url: "https://github.com/adonaandrei/saas-churn-analytics"
+        },
+        {
+          title: "AgriSim",
+          image: "assets/projects/Picsart_26-04-27_13-20-49-374.webp",
+          imageAlt: "AgriSim logo surrounded by vegetables",
+          description: "Developed an Android learning tool for sustainable school gardens. Students can practice virtual planting, browse a plant book, and explore resources on garden preparation and tools.",
+          tags: ["Android", "Educational simulation"],
+          url: "https://github.com/adonaandrei/AgriSim"
+        },
+        {
+          title: "Online Book Ordering, Sales and Inventory Management System",
+          image: "assets/projects/online-book-ordering.webp",
+          imageAlt: "Illustration of books, a laptop, and a bookshop",
+          meta: "2025",
+          description: "Designed a five-entity MySQL database and documented the system with data and process diagrams. Implemented data validation and database operations across four user roles, then built a PHP reporting module with a JSON API for orders and sales by date and payment method.",
+          tags: ["PHP", "MySQL", "Database design", "JSON API"],
+          url: "https://github.com/adonaandrei/online_book_ordering_sales_and_inventory_management_system"
+        }
+      ],
+      experience: [
+        {
+          title: "Student Success Prediction",
+          meta: "Research leadership",
+          description: "Led the research project and authored the manuscript in IEEE format."
+        },
+        {
+          title: "Agri-Sim",
+          meta: "Research leadership · Android development",
+          description: "Led the research project, authored sections I–III of the manuscript, and independently developed the Android app."
+        }
+      ],
+      certificates: [
+        {
+          title: "Endpoint Security",
+          meta: "Cisco Networking Academy · Dec 14, 2026",
+          image: "assets/certificates/cybersecurity/Endpoint_Security_certificate_adona-aj-bsinfotech-gmail-com_1ebc6458-73c7-48c8-8eb9-04aba779d9f3.webp",
+          thumbnail: "assets/certificates/cybersecurity/Endpoint_Security_certificate_adona-aj-bsinfotech-gmail-com_1ebc6458-73c7-48c8-8eb9-04aba779d9f3-thumb.webp",
+          url: "assets/certificates/cybersecurity/Endpoint_Security_certificate_adona-aj-bsinfotech-gmail-com_1ebc6458-73c7-48c8-8eb9-04aba779d9f3.pdf"
+        },
+        {
+          title: "Cyber Threat Management",
+          meta: "Cisco Networking Academy · Dec 13, 2026",
+          image: "assets/certificates/cybersecurity/Cyber_Threat_Management_certificate_adona-aj-bsinfotech-gmail-com_843d62a6-37de-4c18-9bf6-7975a1fb5995 (1).webp",
+          thumbnail: "assets/certificates/cybersecurity/Cyber_Threat_Management_certificate_adona-aj-bsinfotech-gmail-com_843d62a6-37de-4c18-9bf6-7975a1fb5995 (1)-thumb.webp",
+          url: "assets/certificates/cybersecurity/Cyber_Threat_Management_certificate_adona-aj-bsinfotech-gmail-com_843d62a6-37de-4c18-9bf6-7975a1fb5995 (1).pdf"
+        },
+        {
+          title: "Introduction to Cybersecurity",
+          meta: "Cisco Networking Academy · Dec 12, 2026",
+          image: "assets/certificates/cybersecurity/Introduction_to_Cybersecurity_certificate_adona-aj-bsinfotech-gmail-com_d7340bfb-fbce-4d0e-ad74-1bffea5372b9.webp",
+          thumbnail: "assets/certificates/cybersecurity/Introduction_to_Cybersecurity_certificate_adona-aj-bsinfotech-gmail-com_d7340bfb-fbce-4d0e-ad74-1bffea5372b9-thumb.webp",
+          url: "assets/certificates/cybersecurity/Introduction_to_Cybersecurity_certificate_adona-aj-bsinfotech-gmail-com_d7340bfb-fbce-4d0e-ad74-1bffea5372b9.pdf"
+        },
+        {
+          title: "Fortinet Certified Fundamentals in Cybersecurity",
+          meta: "Fortinet · Jun 12, 2026",
+          image: "assets/certificates/cybersecurity/ADONA_Fortinet Certified Fundamentals in Cybersecurity.webp",
+          thumbnail: "assets/certificates/cybersecurity/ADONA_Fortinet Certified Fundamentals in Cybersecurity-thumb.webp",
+          url: "assets/certificates/cybersecurity/ADONA_Fortinet Certified Fundamentals in Cybersecurity.pdf"
+        },
+        {
+          title: "VLAN Fundamentals",
+          meta: "Tech Academy · Jan 16, 2026",
+          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (2).webp",
+          thumbnail: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (2)-thumb.webp",
+          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (2).pdf"
+        },
+        {
+          title: "IPv6 Fundamentals",
+          meta: "Tech Academy · Jan 16, 2026",
+          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A.Adona for _Completion Certificate Request_.webp",
+          thumbnail: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A.Adona for _Completion Certificate Request_-thumb.webp",
+          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A.Adona for _Completion Certificate Request_.pdf"
+        },
+        {
+          title: "Subnetting Fundamentals",
+          meta: "Tech Academy · Jan 14, 2026",
+          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (1).webp",
+          thumbnail: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (1)-thumb.webp",
+          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (1).pdf"
+        },
+        {
+          title: "IPv4 Fundamentals",
+          meta: "Tech Academy · Jan 12, 2026",
+          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_.webp",
+          thumbnail: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_-thumb.webp",
+          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_.pdf"
+        },
+        {
+          title: "Python Data Associate",
+          meta: "DataCamp · Nov 8, 2026",
+          image: "assets/certificates/data-analyst/PDA0012751594241 (1).webp",
+          thumbnail: "assets/certificates/data-analyst/PDA0012751594241 (1)-thumb.webp",
+          url: "assets/certificates/data-analyst/PDA0012751594241 (1).pdf"
+        },
+        {
+          title: "AI Fundamentals",
+          meta: "DataCamp · Nov 7, 2026",
+          image: "assets/certificates/data-analyst/AIF0024155956004.webp",
+          thumbnail: "assets/certificates/data-analyst/AIF0024155956004-thumb.webp",
+          url: "assets/certificates/data-analyst/AIF0024155956004.pdf"
+        },
+        {
+          title: "Data Governance Fundamentals",
+          meta: "DataCamp · Nov 7, 2026",
+          image: "assets/certificates/data-analyst/DG0022420303284 (1).webp",
+          thumbnail: "assets/certificates/data-analyst/DG0022420303284 (1)-thumb.webp",
+          url: "assets/certificates/data-analyst/DG0022420303284 (1).pdf"
+        },
+        {
+          title: "Data Literacy",
+          meta: "DataCamp · Nov 5, 2026",
+          image: "assets/certificates/data-analyst/DL0037037483069 (1).webp",
+          thumbnail: "assets/certificates/data-analyst/DL0037037483069 (1)-thumb.webp",
+          url: "assets/certificates/data-analyst/DL0037037483069 (1).pdf"
+        },
+        {
+          title: "SQL Associate",
+          meta: "DataCamp · Nov 5, 2026",
+          image: "assets/certificates/data-analyst/SQA0019124129626 (1).webp",
+          thumbnail: "assets/certificates/data-analyst/SQA0019124129626 (1)-thumb.webp",
+          url: "assets/certificates/data-analyst/SQA0019124129626 (1).pdf"
+        },
+        {
+          title: "Associate Data Analyst",
+          meta: "DataCamp · Nov 4, 2026",
+          image: "assets/certificates/data-analyst/DAA0012228571109 (1).webp",
+          thumbnail: "assets/certificates/data-analyst/DAA0012228571109 (1)-thumb.webp",
+          url: "assets/certificates/data-analyst/DAA0012228571109 (1).pdf"
+        },
+        {
+          title: "Data Analytics Essentials",
+          meta: "Cisco Networking Academy · Oct 27, 2026",
+          image: "assets/certificates/data-analyst/Data_Analytics_Essentials_certificate_adona-aj-bsinfotech-gmail-com_25179e5d-e721-4c4b-95d1-ec1c55e72f6b.webp",
+          thumbnail: "assets/certificates/data-analyst/Data_Analytics_Essentials_certificate_adona-aj-bsinfotech-gmail-com_25179e5d-e721-4c4b-95d1-ec1c55e72f6b-thumb.webp",
+          url: "assets/certificates/data-analyst/Data_Analytics_Essentials_certificate_adona-aj-bsinfotech-gmail-com_25179e5d-e721-4c4b-95d1-ec1c55e72f6b.pdf"
+        },
+        {
+          title: "Programming for Intermediate Users Using Python",
+          meta: "DICT · Dec 31, 2024",
+          image: "assets/certificates/programming/user-certificate-ca581f45-23dd-43b4-b6e9-74a4f8eb02d8.webp",
+          thumbnail: "assets/certificates/programming/user-certificate-ca581f45-23dd-43b4-b6e9-74a4f8eb02d8-thumb.webp",
+          url: "assets/certificates/programming/user-certificate-ca581f45-23dd-43b4-b6e9-74a4f8eb02d8.pdf"
+        },
+        {
+          title: "CS107: C++ Programming",
+          meta: "Saylor Academy · Jul 6, 2024",
+          image: "assets/certificates/programming/c++ 6328899622AA (1).webp",
+          thumbnail: "assets/certificates/programming/c++ 6328899622AA (1)-thumb.webp",
+          url: "assets/certificates/programming/c++ 6328899622AA (1).pdf"
+        },
+        {
+          title: "Programming for Beginners Using Python",
+          meta: "DICT · Mar 21, 2024",
+          image: "assets/certificates/programming/certificate.webp",
+          thumbnail: "assets/certificates/programming/certificate-thumb.webp",
+          url: "assets/certificates/programming/certificate.pdf"
+        },
+      ],
+      badges: [
+        {
+          title: "Endpoint Security",
+          meta: "Cisco · Dec 14, 2026",
+          image: "assets/badges/endpoint-security.webp",
+          thumbnail: "assets/badges/endpoint-security-thumb.webp",
+          url: "https://www.credly.com/badges/fe80ed36-5691-462d-a66a-ed2702079e80"
+        },
+        {
+          title: "Cyber Threat Management",
+          meta: "Cisco · Dec 13, 2026",
+          image: "assets/badges/cyber-threat-management.webp",
+          thumbnail: "assets/badges/cyber-threat-management-thumb.webp",
+          url: "https://www.credly.com/badges/13315864-ca97-4e3f-b4ff-3bcd7c281af1"
+        },
+        {
+          title: "Introduction to Cybersecurity",
+          meta: "Cisco · Dec 12, 2026",
+          image: "assets/badges/introduction-to-cybersecurity.webp",
+          thumbnail: "assets/badges/introduction-to-cybersecurity-thumb.webp",
+          url: "https://www.credly.com/badges/016c2f80-5dfa-4499-858b-a0c5efaefc06"
+        },
+        {
+          title: "Python Data Associate",
+          meta: "DataCamp · Nov 8, 2026",
+          image: "assets/badges/Python Data Associate - Badge with outline.webp",
+          thumbnail: "assets/badges/Python Data Associate - Badge with outline-thumb.webp",
+          url: "assets/certificates/data-analyst/PDA0012751594241 (1).pdf"
+        },
+        {
+          title: "AI Fundamentals",
+          meta: "DataCamp · Nov 7, 2026",
+          image: "assets/badges/datacamp-ai-fundamentals.webp",
+          thumbnail: "assets/badges/datacamp-ai-fundamentals-thumb.webp",
+          url: "https://www.datacamp.com/skill-verification/AIF0024155956004"
+        },
+        {
+          title: "Data Governance Fundamentals",
+          meta: "DataCamp · Nov 7, 2026",
+          image: "assets/badges/datacamp-data-governance-fundamentals.webp",
+          thumbnail: "assets/badges/datacamp-data-governance-fundamentals-thumb.webp",
+          url: "https://www.datacamp.com/skill-verification/DG0022420303284"
+        },
+        {
+          title: "SQL Associate",
+          meta: "DataCamp · Nov 5, 2026",
+          image: "assets/badges/SQL Associate - badge with outline.webp",
+          thumbnail: "assets/badges/SQL Associate - badge with outline-thumb.webp",
+          url: "assets/certificates/data-analyst/SQA0019124129626 (1).pdf"
+        },
+        {
+          title: "Data Literacy",
+          meta: "DataCamp · Nov 5, 2026",
+          image: "assets/badges/datacamp-data-literacy.webp",
+          thumbnail: "assets/badges/datacamp-data-literacy-thumb.webp",
+          url: "https://www.datacamp.com/skill-verification/DL0037037483069"
+        },
+        {
+          title: "Data Analyst Associate",
+          meta: "DataCamp · Nov 4, 2026",
+          image: "assets/badges/DA Associate - badge with outline.webp",
+          thumbnail: "assets/badges/DA Associate - badge with outline-thumb.webp",
+          url: "assets/certificates/data-analyst/DAA0012228571109 (1).pdf"
+        },
+        {
+          title: "Data Analytics Essentials",
+          meta: "Cisco · Oct 27, 2026",
+          image: "assets/badges/data-analytics-essentials.webp",
+          thumbnail: "assets/badges/data-analytics-essentials-thumb.webp",
+          url: "https://www.credly.com/badges/34185b3d-d427-449d-ae3d-63dfa8217261"
+        },
+        {
+          title: "Technical Introduction to Cybersecurity 3.0",
+          meta: "Fortinet · Jun 13, 2026",
+          image: "assets/badges/technical-introduction-to-cybersecurity.webp",
+          thumbnail: "assets/badges/technical-introduction-to-cybersecurity-thumb.webp",
+          url: "https://www.credly.com/badges/6bd7a680-b77f-428b-a9ff-0636aca8cd39"
+        },
+        {
+          title: "Fortinet Certified Fundamentals Cybersecurity",
+          meta: "Fortinet · Jun 12, 2026",
+          image: "assets/badges/fortinet-certified-fundamentals-cybersecurity.webp",
+          thumbnail: "assets/badges/fortinet-certified-fundamentals-cybersecurity-thumb.webp",
+          url: "https://www.credly.com/badges/57ad1727-ebf1-40d6-b77f-57cbc84ae3e6"
+        },
+        {
+          title: "Fortinet NSE 1 Certified in Cybersecurity",
+          meta: "Fortinet · Jun 12, 2026",
+          image: "assets/badges/fortinet-nse-1-cybersecurity.webp",
+          thumbnail: "assets/badges/fortinet-nse-1-cybersecurity-thumb.webp",
+          url: "https://www.credly.com/badges/579ce790-52fc-4398-8715-712c7f8b5d2a"
+        },
+        {
+          title: "Fortinet NSE 2 Certified in Cybersecurity",
+          meta: "Fortinet · Jun 12, 2026",
+          image: "assets/badges/fortinet-nse-2-cybersecurity.webp",
+          thumbnail: "assets/badges/fortinet-nse-2-cybersecurity-thumb.webp",
+          url: "https://www.credly.com/badges/eaf217c6-1ad3-484b-b60e-2f232e09234a"
+        },
+        {
+          title: "Getting Started in Cybersecurity 3.0",
+          meta: "Fortinet · Jun 12, 2026",
+          image: "assets/badges/getting-started-in-cybersecurity.webp",
+          thumbnail: "assets/badges/getting-started-in-cybersecurity-thumb.webp",
+          url: "https://www.credly.com/badges/a851a69f-f631-49ef-8f03-a0d768fd6971"
+        },
+        {
+          title: "Introduction to the Threat Landscape 3.0",
+          meta: "Fortinet · Jun 11, 2026",
+          image: "assets/badges/introduction-to-the-threat-landscape.webp",
+          thumbnail: "assets/badges/introduction-to-the-threat-landscape-thumb.webp",
+          url: "https://www.credly.com/badges/1200708d-0ff8-4665-a154-5626ea4ddcc5"
+        },
+      ],
+      posts: [
+        // { title: "Article title", meta: "Publication date", description: "Short summary.", url: "https://example.com/article" },
+      ],
+      gallery: [
+        // { image: "assets/gallery.webp", thumbnail: "assets/gallery-thumb.webp", imageAlt: "Describe the image", caption: "Photo caption" },
+      ],
+      showGitHubActivity: false,
+      activity: {
+        // Public GitHub contribution snapshot from December 20, 2026.
+        "2025-04-07": 2,
+        "2025-04-22": 3,
+        "2025-04-29": 2,
+        "2025-05-08": 2,
+        "2025-07-02": 2,
+        "2026-11-10": 2,
+        "2026-11-16": 4,
+        "2026-11-17": 1,
+        "2026-11-22": 1,
+        "2026-11-25": 3,
+        "2026-11-30": 3,
+        "2026-12-02": 2,
+        "2026-12-19": 2,
+        "2026-12-20": 4
       }
-      if (/^(?:[a-z][a-z\d+.-]*:|\/|[?#])/i.test(path)) return "";
-      const pathname = path.split(/[?#]/, 1)[0];
-      return /\.[a-z\d]{1,12}$/i.test(pathname) ? path : "";
-    }
+    });
 
-    function emailAddress(value) {
-      const address = (value || "").trim();
-      const input = el("input");
-      input.type = "email";
-      input.value = address;
-      return address && !/[\r\n?#]/.test(address) && input.validity.valid ? address : "";
-    }
-
-    function link(label, href, className, iconName) {
-      const node = el("a", className, label);
-      node.href = href;
-      if (iconName) node.append(icon(iconName));
-      return node;
-    }
-
-    function fillImage(box, source, alt, eager = false) {
-      const src = fileOrWeb(source);
-      if (!src) return;
-      const image = el("img");
-      image.alt = alt || "";
-      image.loading = eager ? "eager" : "lazy";
-      image.decoding = "async";
-      const fallback = [...box.childNodes];
-      image.addEventListener("error", () => setChildren(box, ...fallback), { once: true });
-      setChildren(box, image);
-      image.src = src;
-    }
-
-    const owner = portfolio.name.trim();
-    const brand = portfolio.shortName.trim() || owner;
     const recipient = emailAddress(portfolio.email);
-    if (owner || brand) byId("brand-name").textContent = owner || brand;
-    if (owner) {
-      byId("name").textContent = owner;
-      byId("footer-name").textContent = owner + " · Portfolio";
-    }
-    if (portfolio.role) byId("role").textContent = portfolio.role;
-    if (portfolio.bio) byId("bio").textContent = portfolio.bio;
-    if (portfolio.initials) byId("portrait").textContent = portfolio.initials;
-    fillImage(byId("portrait"), portfolio.photo, owner ? "Portrait of " + owner : "Profile photo", true);
-
+    if (owner) byId("footer-name").textContent = owner + " · Portfolio";
     const showWriting = portfolio.posts.length > 0;
     const galleryEntries = portfolio.gallery.filter(item => fileOrWeb(item.image));
     const activitySection = byId("github-activity");
@@ -1318,6 +1326,15 @@
       });
     }
     route(false);
+
+    // Registration is optional. The live site also works with browser storage disabled.
+    if (location.protocol === "https:" && "serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(() => {
+          // The normal network path remains available.
+        });
+      }, { once: true });
+    }
 
     function updateThemeButtons() {
       const dark = document.documentElement.dataset.theme === "dark";
