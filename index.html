@@ -3,63 +3,290 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A personal IT portfolio with projects, skills, a résumé, and certificates.">
+  <meta name="description" content="Andrei Joshua A. Adona's IT portfolio featuring software and data projects, research, and certifications in programming, analytics, cybersecurity, and networking.">
   <title>IT portfolio</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23242321'/%3E%3Cpath d='M6 10h7l3 3h10v11H6z' fill='none' stroke='%23f0cd78' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/profile/favicon.png">
 
   <!-- EDIT YOUR CONTENT HERE. Keep this file beside an assets/ folder for photos and PDFs.
        Remove the // before an example row to use it. Duplicate rows to add more entries.
        The preview labels disappear as you fill in each section. -->
   <script>
     const portfolio = {
-      name: "",
-      shortName: "",          // Optional shorter name for the navigation.
-      initials: "",           // Optional alternative to a photo.
-      role: "",
-      bio: "",                // Use \n\n between paragraphs.
-      photo: "",              // Example: "assets/profile.jpg"
-      education: "",
-      resume: "",             // Example: "assets/resume.pdf"
-      email: "",              // Destination for the message panel.
-      github: "",             // Full profile URL.
-      linkedin: "",
+      name: "Andrei Joshua A. Adona",
+      shortName: "Andrei Adona",
+      initials: "AA",
+      role: "Information Technology Student",
+      bio: "I’m a BS Information Technology student based in Bacoor City, Cavite. My projects include data dashboards, a web-based inventory system, and an Android app. My certifications and training span programming, data analytics, cybersecurity, and networking.\n\nI’m open to IT internship opportunities and expect to be available for a 600-hour placement starting in early January 2027, subject to my school’s schedule. I prefer on-site work and am open to hybrid or remote arrangements.",
+      photo: "assets/profile/ADONA2X2.png",
+      education: [
+        {
+          title: "BS Information Technology",
+          meta: 'Eulogio "Amang" Rodriguez Institute of Science and Technology · Sampaloc, Manila · Expected 2027',
+          description: "Coursework includes Practical Data Science, Business Analytics, Database Management Systems I and II, Quantitative Methods, and Information Management."
+        },
+        {
+          title: "Science, Technology, Engineering, and Mathematics (STEM)",
+          meta: "Angono National High School · Angono, Rizal · 2023",
+          description: "Graduated with High Honors and a general average of 95. Coursework included Statistics and Probability, Practical Research 1 and 2, Basic Calculus, and Research/Capstone."
+        }
+      ],
+      resume: "assets/resume/Adona_Resume.pdf",
+      resumePreview: "assets/resume/Adona_Resume_preview.jpg",
+      email: "adonaandrei92@gmail.com",
+      github: "https://github.com/adonaandrei",
+      linkedin: "https://www.linkedin.com/in/adonaandrei",
+      credly: "https://www.credly.com/users/andrei-joshua-adona",
       skills: [
-        { label: "Languages", items: [] },
-        { label: "Frameworks", items: [] },
-        { label: "Tools", items: [] }
-        // Example: change items: [] to items: ["Python", "SQL"].
+        { label: "Data analysis", items: ["pandas", "NumPy", "Matplotlib", "Seaborn", "Exploratory data analysis", "Data profiling", "Data cleaning", "Data validation"] },
+        { label: "Databases", items: ["SQL", "PostgreSQL", "MySQL", "Joins", "Subqueries", "CTEs", "Window functions", "Data modeling"] },
+        { label: "Business intelligence", items: ["Power BI", "DAX", "Data visualization", "Dashboard development"] },
+        { label: "Microsoft Excel", items: ["PivotTables", "XLOOKUP", "VLOOKUP", "SUMIFS", "Data cleaning"] },
+        { label: "Programming", items: ["Python", "C++", "PHP"] },
+        { label: "Cybersecurity", items: ["Cybersecurity fundamentals", "Endpoint security", "Cyber threat management"] },
+        { label: "Networking", items: ["IPv4", "IPv6", "Subnetting", "VLANs"] },
+        { label: "Development tools", items: ["Jupyter Notebook", "Git", "GitHub", "VS Code"] }
       ],
       projects: [
-        // { title: "Project name", description: "What you built and why.", tags: ["Technology"], image: "assets/project.jpg", imageAlt: "Describe the screenshot", url: "https://example.com/project" },
+        {
+          title: "Online Payment Fraud Analysis",
+          meta: "2026",
+          description: "Profiled 590,540 payments, validated a PostgreSQL join to preserve one row per payment, and built a two-page Power BI report. In an eight-week backtest, product-relative ranking surfaced 55 fraud cases versus 15 at the same review capacity. Product C had the highest reference-period fraud rate at 11.29%.",
+          tags: ["Python", "pandas", "PostgreSQL", "Power BI"],
+          url: "https://github.com/adonaandrei/online_payment_fraud_analysis"
+        },
+        {
+          title: "SaaS Churn Analysis",
+          meta: "2026",
+          description: "Explored churn across plan, billing, support, and usage in 2,800 synthetic SaaS records. Built a two-page Power BI dashboard and identified a 24.1-percentage-point difference in churn share between accounts with one and two failed payments. Proposed a payment recovery experiment.",
+          tags: ["Python", "pandas", "Seaborn", "Power BI", "DAX"],
+          url: "https://github.com/adonaandrei/saas-churn-analytics"
+        },
+        {
+          title: "Online Book Ordering, Sales and Inventory Management System",
+          meta: "2025",
+          description: "Designed a five-entity MySQL database and documented the system with data and process diagrams. Implemented data validation and database operations across four user roles, then built a PHP reporting module with a JSON API for orders and sales by date and payment method.",
+          tags: ["PHP", "MySQL", "Database design", "JSON API"],
+          url: "https://github.com/adonaandrei/online_book_ordering_sales_and_inventory_management_system"
+        }
       ],
       experience: [
-        // { title: "Role or activity", meta: "Organization · Dates", description: "What you did." },
+        {
+          title: "Student Success Prediction",
+          meta: "Research leadership",
+          description: "Led the research project and authored the manuscript in IEEE format."
+        },
+        {
+          title: "Agri-Sim",
+          meta: "Research leadership · Android development",
+          description: "Led the research project, authored sections I–III of the manuscript, and independently developed the Android app."
+        }
       ],
       certificates: [
         {
+          title: "Endpoint Security",
+          meta: "Cisco Networking Academy · Dec 14, 2026",
+          image: "assets/certificates/cybersecurity/Endpoint_Security_certificate_adona-aj-bsinfotech-gmail-com_1ebc6458-73c7-48c8-8eb9-04aba779d9f3.jpg",
+          url: "assets/certificates/cybersecurity/Endpoint_Security_certificate_adona-aj-bsinfotech-gmail-com_1ebc6458-73c7-48c8-8eb9-04aba779d9f3.pdf"
+        },
+        {
+          title: "Cyber Threat Management",
+          meta: "Cisco Networking Academy · Dec 13, 2026",
+          image: "assets/certificates/cybersecurity/Cyber_Threat_Management_certificate_adona-aj-bsinfotech-gmail-com_843d62a6-37de-4c18-9bf6-7975a1fb5995 (1).jpg",
+          url: "assets/certificates/cybersecurity/Cyber_Threat_Management_certificate_adona-aj-bsinfotech-gmail-com_843d62a6-37de-4c18-9bf6-7975a1fb5995 (1).pdf"
+        },
+        {
+          title: "Introduction to Cybersecurity",
+          meta: "Cisco Networking Academy · Dec 12, 2026",
+          image: "assets/certificates/cybersecurity/Introduction_to_Cybersecurity_certificate_adona-aj-bsinfotech-gmail-com_d7340bfb-fbce-4d0e-ad74-1bffea5372b9.jpg",
+          url: "assets/certificates/cybersecurity/Introduction_to_Cybersecurity_certificate_adona-aj-bsinfotech-gmail-com_d7340bfb-fbce-4d0e-ad74-1bffea5372b9.pdf"
+        },
+        {
           title: "Fortinet Certified Fundamentals in Cybersecurity",
-          meta: "Fortinet",
-          url: "assets/certificates/ADONA_Fortinet Certified Fundamentals in Cybersecurity.pdf"
+          meta: "Fortinet · Jun 12, 2026",
+          image: "assets/certificates/cybersecurity/ADONA_Fortinet Certified Fundamentals in Cybersecurity.jpg",
+          url: "assets/certificates/cybersecurity/ADONA_Fortinet Certified Fundamentals in Cybersecurity.pdf"
         },
         {
-          title: "Completion Certificate",
-          meta: "Certificate",
-          url: "assets/certificates/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_.pdf"
+          title: "VLAN Fundamentals",
+          meta: "Tech Academy · Jan 16, 2026",
+          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (2).jpg",
+          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (2).pdf"
         },
         {
-          title: "Completion Certificate Request",
-          meta: "Certificate",
-          url: "assets/certificates/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (1).pdf"
+          title: "IPv6 Fundamentals",
+          meta: "Tech Academy · Jan 16, 2026",
+          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A.Adona for _Completion Certificate Request_.jpg",
+          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A.Adona for _Completion Certificate Request_.pdf"
         },
         {
-          title: "Completion Certificate Request",
-          meta: "Certificate",
-          url: "assets/certificates/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (2).pdf"
+          title: "Subnetting Fundamentals",
+          meta: "Tech Academy · Jan 14, 2026",
+          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (1).jpg",
+          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_ (1).pdf"
         },
         {
-          title: "Completion Certificate",
-          meta: "Certificate",
-          url: "assets/certificates/Certificate for Andrei Joshua A.Adona for _Completion Certificate Request_.pdf"
+          title: "IPv4 Fundamentals",
+          meta: "Tech Academy · Jan 12, 2026",
+          image: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_.jpg",
+          url: "assets/certificates/cybersecurity/Certificate for Andrei Joshua A. Adona for _Completion Certificate Request_.pdf"
+        },
+        {
+          title: "Python Data Associate",
+          meta: "DataCamp · Nov 8, 2026",
+          image: "assets/certificates/data-analyst/PDA0012751594241 (1).jpg",
+          url: "assets/certificates/data-analyst/PDA0012751594241 (1).pdf"
+        },
+        {
+          title: "AI Fundamentals",
+          meta: "DataCamp · Nov 7, 2026",
+          image: "assets/certificates/data-analyst/AIF0024155956004.jpg",
+          url: "assets/certificates/data-analyst/AIF0024155956004.pdf"
+        },
+        {
+          title: "Data Governance Fundamentals",
+          meta: "DataCamp · Nov 7, 2026",
+          image: "assets/certificates/data-analyst/DG0022420303284 (1).jpg",
+          url: "assets/certificates/data-analyst/DG0022420303284 (1).pdf"
+        },
+        {
+          title: "Data Literacy",
+          meta: "DataCamp · Nov 5, 2026",
+          image: "assets/certificates/data-analyst/DL0037037483069 (1).jpg",
+          url: "assets/certificates/data-analyst/DL0037037483069 (1).pdf"
+        },
+        {
+          title: "SQL Associate",
+          meta: "DataCamp · Nov 5, 2026",
+          image: "assets/certificates/data-analyst/SQA0019124129626 (1).jpg",
+          url: "assets/certificates/data-analyst/SQA0019124129626 (1).pdf"
+        },
+        {
+          title: "Associate Data Analyst",
+          meta: "DataCamp · Nov 4, 2026",
+          image: "assets/certificates/data-analyst/DAA0012228571109 (1).jpg",
+          url: "assets/certificates/data-analyst/DAA0012228571109 (1).pdf"
+        },
+        {
+          title: "Data Analytics Essentials",
+          meta: "Cisco Networking Academy · Oct 27, 2026",
+          image: "assets/certificates/data-analyst/Data_Analytics_Essentials_certificate_adona-aj-bsinfotech-gmail-com_25179e5d-e721-4c4b-95d1-ec1c55e72f6b.jpg",
+          url: "assets/certificates/data-analyst/Data_Analytics_Essentials_certificate_adona-aj-bsinfotech-gmail-com_25179e5d-e721-4c4b-95d1-ec1c55e72f6b.pdf"
+        },
+        {
+          title: "Programming for Intermediate Users Using Python",
+          meta: "DICT · Dec 31, 2024",
+          image: "assets/certificates/programming/user-certificate-ca581f45-23dd-43b4-b6e9-74a4f8eb02d8.jpg",
+          url: "assets/certificates/programming/user-certificate-ca581f45-23dd-43b4-b6e9-74a4f8eb02d8.pdf"
+        },
+        {
+          title: "CS107: C++ Programming",
+          meta: "Saylor Academy · Jul 6, 2024",
+          image: "assets/certificates/programming/c++ 6328899622AA (1).jpg",
+          url: "assets/certificates/programming/c++ 6328899622AA (1).pdf"
+        },
+        {
+          title: "Programming for Beginners Using Python",
+          meta: "DICT · Mar 21, 2024",
+          image: "assets/certificates/programming/certificate.jpg",
+          url: "assets/certificates/programming/certificate.pdf"
+        },
+      ],
+      badges: [
+        {
+          title: "Endpoint Security",
+          meta: "Cisco · Dec 14, 2026",
+          image: "assets/badges/endpoint-security.png",
+          url: "https://www.credly.com/badges/fe80ed36-5691-462d-a66a-ed2702079e80"
+        },
+        {
+          title: "Cyber Threat Management",
+          meta: "Cisco · Dec 13, 2026",
+          image: "assets/badges/cyber-threat-management.png",
+          url: "https://www.credly.com/badges/13315864-ca97-4e3f-b4ff-3bcd7c281af1"
+        },
+        {
+          title: "Introduction to Cybersecurity",
+          meta: "Cisco · Dec 12, 2026",
+          image: "assets/badges/introduction-to-cybersecurity.png",
+          url: "https://www.credly.com/badges/016c2f80-5dfa-4499-858b-a0c5efaefc06"
+        },
+        {
+          title: "Python Data Associate",
+          meta: "DataCamp · Nov 8, 2026",
+          image: "assets/badges/Python Data Associate - Badge with outline.png",
+          url: "assets/certificates/data-analyst/PDA0012751594241 (1).pdf"
+        },
+        {
+          title: "AI Fundamentals",
+          meta: "DataCamp · Nov 7, 2026",
+          image: "assets/badges/datacamp-ai-fundamentals.png",
+          url: "https://www.datacamp.com/skill-verification/AIF0024155956004"
+        },
+        {
+          title: "Data Governance Fundamentals",
+          meta: "DataCamp · Nov 7, 2026",
+          image: "assets/badges/datacamp-data-governance-fundamentals.png",
+          url: "https://www.datacamp.com/skill-verification/DG0022420303284"
+        },
+        {
+          title: "SQL Associate",
+          meta: "DataCamp · Nov 5, 2026",
+          image: "assets/badges/SQL Associate - badge with outline.png",
+          url: "assets/certificates/data-analyst/SQA0019124129626 (1).pdf"
+        },
+        {
+          title: "Data Literacy",
+          meta: "DataCamp · Nov 5, 2026",
+          image: "assets/badges/datacamp-data-literacy.png",
+          url: "https://www.datacamp.com/skill-verification/DL0037037483069"
+        },
+        {
+          title: "Data Analyst Associate",
+          meta: "DataCamp · Nov 4, 2026",
+          image: "assets/badges/DA Associate - badge with outline.png",
+          url: "assets/certificates/data-analyst/DAA0012228571109 (1).pdf"
+        },
+        {
+          title: "Data Analytics Essentials",
+          meta: "Cisco · Oct 27, 2026",
+          image: "assets/badges/data-analytics-essentials.png",
+          url: "https://www.credly.com/badges/34185b3d-d427-449d-ae3d-63dfa8217261"
+        },
+        {
+          title: "Technical Introduction to Cybersecurity 3.0",
+          meta: "Fortinet · Jun 13, 2026",
+          image: "assets/badges/technical-introduction-to-cybersecurity.png",
+          url: "https://www.credly.com/badges/6bd7a680-b77f-428b-a9ff-0636aca8cd39"
+        },
+        {
+          title: "Fortinet Certified Fundamentals Cybersecurity",
+          meta: "Fortinet · Jun 12, 2026",
+          image: "assets/badges/fortinet-certified-fundamentals-cybersecurity.png",
+          url: "https://www.credly.com/badges/57ad1727-ebf1-40d6-b77f-57cbc84ae3e6"
+        },
+        {
+          title: "Fortinet NSE 1 Certified in Cybersecurity",
+          meta: "Fortinet · Jun 12, 2026",
+          image: "assets/badges/fortinet-nse-1-cybersecurity.png",
+          url: "https://www.credly.com/badges/579ce790-52fc-4398-8715-712c7f8b5d2a"
+        },
+        {
+          title: "Fortinet NSE 2 Certified in Cybersecurity",
+          meta: "Fortinet · Jun 12, 2026",
+          image: "assets/badges/fortinet-nse-2-cybersecurity.png",
+          url: "https://www.credly.com/badges/eaf217c6-1ad3-484b-b60e-2f232e09234a"
+        },
+        {
+          title: "Getting Started in Cybersecurity 3.0",
+          meta: "Fortinet · Jun 12, 2026",
+          image: "assets/badges/getting-started-in-cybersecurity.png",
+          url: "https://www.credly.com/badges/a851a69f-f631-49ef-8f03-a0d768fd6971"
+        },
+        {
+          title: "Introduction to the Threat Landscape 3.0",
+          meta: "Fortinet · Jun 11, 2026",
+          image: "assets/badges/introduction-to-the-threat-landscape.png",
+          url: "https://www.credly.com/badges/1200708d-0ff8-4665-a154-5626ea4ddcc5"
         },
       ],
       posts: [
@@ -68,9 +295,23 @@
       gallery: [
         // { image: "assets/gallery.jpg", imageAlt: "Describe the image", caption: "Photo caption" },
       ],
+      showGitHubActivity: false,
       activity: {
-        // Optional GitHub calendar. Enter dates and counts yourself.
-        // "2026-01-15": 3,
+        // Public GitHub contribution snapshot from December 20, 2026.
+        "2025-04-07": 2,
+        "2025-04-22": 3,
+        "2025-04-29": 2,
+        "2025-05-08": 2,
+        "2025-07-02": 2,
+        "2026-11-10": 2,
+        "2026-11-16": 4,
+        "2026-11-17": 1,
+        "2026-11-22": 1,
+        "2026-11-25": 3,
+        "2026-11-30": 3,
+        "2026-12-02": 2,
+        "2026-12-19": 2,
+        "2026-12-20": 4
       }
     };
     try {
@@ -86,6 +327,7 @@
   <style>
     :root {
       color-scheme: dark;
+      --moon-white: #f1f7fb;
       --bg: #151515;
       --rail: #171717;
       --panel: #1b1b1b;
@@ -93,18 +335,19 @@
       --hover: #292824;
       --line: #33322f;
       --control: #5d5b55;
-      --ink: #efede8;
-      --body: #cfcdc6;
-      --muted: #aaa79f;
-      --accent: #f0cd78;
-      --accent-ink: #211c11;
+      --ink: var(--moon-white);
+      --body: #ced7e5;
+      --muted: #a7b3c5;
+      --accent-ink: #061e2d;
+      --highlight: #1aacea;
+      --interaction-accent: var(--highlight);
       --on-solid: #191917;
       --shade: rgba(0, 0, 0, .56);
       --grid-blank: #33322f;
-      --heat-1: #66542e;
-      --heat-2: #927638;
-      --heat-3: #bd994d;
-      --heat-4: #f0cd78;
+      --heat-1: #16455c;
+      --heat-2: #17688e;
+      --heat-3: #208fbf;
+      --heat-4: var(--highlight);
       --sans: "Geist", "Segoe UI", Arial, "Liberation Sans", sans-serif;
       --mono: "Geist Mono", Consolas, "Liberation Mono", monospace;
       --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
@@ -113,25 +356,24 @@
     }
     :root[data-theme="light"] {
       color-scheme: light;
-      --bg: #fdfcf9;
-      --rail: #fbfaf7;
-      --panel: #fffefb;
-      --well: #f1efea;
-      --hover: #eeece5;
-      --line: #dedbd3;
-      --control: #8f8b80;
-      --ink: #21211d;
-      --body: #45443d;
-      --muted: #69675e;
-      --accent: #edd083;
-      --accent-ink: #272012;
-      --on-solid: #fffef9;
-      --shade: rgba(28, 27, 23, .34);
-      --grid-blank: #e9e6df;
-      --heat-1: #ddc78e;
-      --heat-2: #c4a85d;
-      --heat-3: #997a31;
-      --heat-4: #6b5019;
+      --bg: var(--moon-white);
+      --rail: #e7eef9;
+      --panel: #f5f8fe;
+      --well: #e1e9f6;
+      --hover: #dde7f5;
+      --line: #cfd9e7;
+      --control: #75859b;
+      --ink: #172335;
+      --body: #334258;
+      --muted: #4f5e73;
+      --interaction-accent: #005f8f;
+      --on-solid: var(--moon-white);
+      --shade: rgba(18, 29, 45, .34);
+      --grid-blank: #e1e8f2;
+      --heat-1: #c2e9fb;
+      --heat-2: #7eccf1;
+      --heat-3: #2f91c2;
+      --heat-4: #075b88;
     }
     *, *::before, *::after { box-sizing: border-box; }
     [hidden] { display: none !important; }
@@ -149,11 +391,11 @@
     button, input, textarea, select { font: inherit; }
     a { color: inherit; text-decoration: none; }
     button { color: inherit; cursor: pointer; }
-    :focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+    :focus-visible { outline: 2px solid var(--interaction-accent); outline-offset: 4px; }
     [tabindex="-1"]:focus { outline: none; }
     button, a, input, textarea, select { -webkit-tap-highlight-color: transparent; }
     button, a { touch-action: manipulation; }
-    ::selection { background: var(--accent); color: var(--accent-ink); }
+    ::selection { background: var(--highlight); color: var(--accent-ink); }
     .defs { position: absolute; width: 0; height: 0; overflow: hidden; }
     .icon {
       width: 1rem; height: 1rem; display: inline-block; flex: none;
@@ -167,15 +409,8 @@
       display: flex; flex-direction: column; padding: 2.7rem 1.5rem 1.35rem;
       background: var(--rail); border-right: 1px solid var(--line); overflow-y: auto;
     }
-    .brand { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: .7rem; width: fit-content; max-width: 100%; }
-    .brand-mark {
-      display: grid; place-items: center; width: 2.35rem; height: 2.35rem;
-      flex: none; border: 1px solid var(--line); border-radius: .58rem; background: var(--well); color: var(--ink);
-    }
-    .brand-mark .icon { width: 1.27rem; height: 1.27rem; }
-    .brand-text, .brand-name, .brand-role { display: block; min-width: 0; }
-    .brand-name { color: var(--ink); font: 500 1.12rem/1.17 var(--serif); letter-spacing: -.025em; }
-    .brand-role { margin-top: .23rem; color: var(--muted); font: .64rem/1.3 var(--mono); letter-spacing: .035em; }
+    .brand { display: block; width: fit-content; max-width: 100%; }
+    .brand-name { display: block; color: var(--ink); font: 700 1.125rem/1.4 var(--sans); letter-spacing: -.02em; }
     .menu-content { display: flex; flex: 1; flex-direction: column; }
     .navigation { margin-top: 1.7rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
     .navigation a {
@@ -186,7 +421,7 @@
     .navigation a .icon { width: .92rem; opacity: 0; transform: translateX(-3px); }
     .navigation a[aria-current="page"] { color: var(--ink); }
     .navigation a[aria-current="page"] .icon { opacity: 1; transform: none; }
-    .navigation a:hover, .rail-button:hover, .icon-btn:hover { color: var(--ink); background: var(--hover); }
+    .navigation a:is(:hover, :focus-visible), .rail-button:hover, .icon-btn:hover { color: var(--interaction-accent); background: var(--hover); }
     .rail-tools { margin-top: auto; padding-top: 2rem; }
     .rail-tools-inner { border-top: 1px solid var(--line); padding-top: .65rem; }
     .rail-button {
@@ -215,8 +450,8 @@
     .profile { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1.12rem; margin-bottom: 1.25rem; }
     .portrait {
       width: 5rem; height: 5rem; flex: none; display: grid; place-items: center;
-      overflow: hidden; border: 1px solid var(--line); border-radius: .85rem; background: var(--well);
-      color: var(--muted); font: 1.6rem/1 var(--serif);
+      overflow: hidden; border: 1px solid var(--line); border-radius: .85rem;
+      color: var(--accent-ink); background: var(--highlight); font: 1.6rem/1 var(--serif);
     }
     .portrait .icon { width: 2.15rem; height: 2.15rem; stroke-width: 1.15; }
     .portrait img, .thumb img, .gallery-tile img { width: 100%; height: 100%; display: block; object-fit: cover; }
@@ -233,14 +468,14 @@
       font: 500 .79rem/1.3 var(--sans);
     }
     .button .icon, .text-link .icon { width: .9rem; height: .9rem; }
-    .button:hover { background: var(--hover); }
+    .button:hover { color: var(--interaction-accent); border-color: var(--interaction-accent); background: var(--hover); }
     .button.solid, .skip { background: var(--ink); color: var(--on-solid); border-color: var(--ink); }
-    .button.solid:hover { opacity: .88; }
+    .button.solid:hover { color: var(--accent-ink); border-color: var(--highlight); background: var(--highlight); }
     .text-link, .back-link {
       display: inline-grid; grid-auto-flow: column; align-items: center; gap: .42rem; min-height: 1.6rem;
       color: var(--muted); font-size: .67rem; letter-spacing: .025em; white-space: nowrap;
     }
-    .text-link:hover, .back-link:hover { color: var(--ink); text-decoration: underline; text-underline-offset: .25em; }
+    .text-link:hover, .back-link:hover { color: var(--interaction-accent); text-decoration: underline; text-underline-offset: .25em; }
     .skill-groups { display: grid; gap: .9rem; }
     .skill-row { display: grid; grid-template-columns: 7.4rem minmax(0, 1fr); gap: .4rem 1rem; align-items: baseline; }
     .skill-name { color: var(--body); font-size: .8rem; font-weight: 500; }
@@ -250,12 +485,24 @@
       border: 1px solid var(--line); background: var(--panel); border-radius: .36rem; font-size: .64rem; line-height: 1.35;
     }
     .pill.slot { border-style: dashed; background: transparent; color: var(--muted); }
+    .pill:not(.slot):hover { border-color: var(--interaction-accent); }
     .stack { display: grid; gap: .65rem; }
+    .certificate-groups { display: grid; gap: 1.25rem; }
+    .certificate-group-title { margin-bottom: .55rem; font-size: .95rem; color: var(--ink); }
+    .empty-state { font-size: .85rem; color: var(--muted); }
     .entry {
       display: grid; grid-template-columns: auto minmax(0, 1fr); grid-auto-flow: column; grid-auto-columns: auto; align-items: start; gap: .95rem; padding: 1.02rem 1.08rem; min-width: 0;
       color: var(--body); background: var(--panel); border: 1px solid var(--line); border-radius: .66rem;
     }
-    a.entry:hover, a.gallery-tile:hover, button.gallery-tile:hover { border-color: var(--control); background: var(--hover); }
+    .resume-entry { display: block; }
+    .resume-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
+    .resume-preview:not(:empty) { margin-top: 1rem; }
+    .resume-preview img { display: block; width: 100%; height: auto; border-radius: .35rem; }
+    a.entry:hover, button.entry:hover, a.gallery-tile:hover, button.gallery-tile:hover { border-color: var(--interaction-accent); background: var(--hover); }
+    .certificate-entry { font: inherit; text-align: left; cursor: zoom-in; align-items: center; }
+    .certificate-entry .thumb { width: clamp(3.75rem, 12vw, 6rem); height: auto; aspect-ratio: 4 / 3; }
+    .certificate-entry .thumb img, .badge-entry .thumb img { object-fit: contain; }
+    .certificate-entry .card-title, .certificate-meta { display: block; }
     .thumb {
       display: grid; place-items: center; flex: none; width: 2.95rem; height: 2.95rem;
       overflow: hidden; color: var(--muted); border: 1px solid var(--line); border-radius: .5rem; background: var(--well);
@@ -263,7 +510,7 @@
     .thumb .icon { width: 1.4rem; height: 1.4rem; stroke-width: 1.45; }
     .entry-main { min-width: 0; flex: 1; }
     .card-title { font-size: 1.13rem; letter-spacing: -.022em; }
-    .entry p { margin-top: .21rem; font-size: .81rem; color: var(--muted); line-height: 1.5; }
+    .entry p, .certificate-meta { margin-top: .21rem; font-size: .81rem; color: var(--muted); line-height: 1.5; }
     .entry .chips { margin-top: .56rem; }
     .entry-arrow { color: var(--muted); margin-top: .12rem; }
     .timeline { padding-left: 1.15rem; border-left: 1px solid var(--line); margin-left: .25rem; }
@@ -278,23 +525,32 @@
     .calendar-foot { color: var(--muted); margin-top: .7rem; font-size: .75rem; }
     .mini-label { margin: 0; color: var(--muted); font-size: .67rem; font-weight: 400; }
     .year-select { min-height: 1.85rem; border: 1px solid var(--line); border-radius: .35rem; color: var(--body); background: var(--panel); padding: .15rem .45rem; font-size: .68rem; cursor: pointer; }
+    .year-select:hover { border-color: var(--interaction-accent); }
     .heatmap { display: grid; grid-template-rows: repeat(7, 1fr); grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 2px; height: clamp(2.8rem, 5.5vw, 4.25rem); }
     .day { background: var(--grid-blank); border-radius: 1px; }
     .day[data-level="1"] { background: var(--heat-1); }
     .day[data-level="2"] { background: var(--heat-2); }
     .day[data-level="3"] { background: var(--heat-3); }
     .day[data-level="4"] { background: var(--heat-4); }
-    .socials { display: flex; flex-wrap: wrap; gap: .55rem; }
-    .social-slot { display: inline-grid; grid-auto-flow: column; align-items: center; gap: .5rem; color: var(--muted); font-size: .8rem; min-height: 2.2rem; }
-    .socials .social-slot + .social-slot { margin-left: .75rem; }
+    .socials { display: grid; justify-items: start; list-style: none; margin: 0; padding: 0; }
+    .socials li { min-width: 0; max-width: 100%; }
+    .social-link {
+      display: grid; grid-template-columns: 1rem minmax(0, 1fr); align-items: center; gap: .65rem;
+      min-height: 2.25rem; padding-block: .25rem; color: var(--body); font-size: 1rem;
+    }
+    .social-link > .icon { color: var(--muted); }
+    .social-link-label { overflow-wrap: anywhere; text-decoration: underline; text-decoration-color: var(--control); text-underline-offset: .23em; }
+    .social-link-label .icon { width: .8rem; height: .8rem; margin-inline-start: .28rem; color: var(--muted); vertical-align: -.05em; }
+    .social-link:hover, .social-link:hover .icon { color: var(--interaction-accent); }
+    .social-link:hover .social-link-label { text-decoration-color: currentColor; }
     .gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .65rem; }
     .gallery-tile {
       position: relative; display: grid; place-items: center; width: 100%; aspect-ratio: 4 / 3; min-height: 4rem;
       padding: 0; color: var(--muted); border: 1px solid var(--line); border-radius: .6rem; background: var(--well); overflow: hidden;
     }
     @supports not (aspect-ratio: 4 / 3) {
-      .actions, .chips, .socials { gap: 0; }
-      .actions > :not(:last-child), .socials > :not(:last-child) { margin-right: .55rem; }
+      .actions, .chips { gap: 0; }
+      .actions > :not(:last-child) { margin-right: .55rem; }
       .chips > .pill { margin: .1rem .36rem .1rem 0; }
       .gallery-tile::before { content: ""; padding-top: 75%; grid-area: 1 / 1; }
       .gallery-tile > .icon { grid-area: 1 / 1; }
@@ -309,7 +565,7 @@
     .message-button {
       position: fixed; right: max(1.5rem, env(safe-area-inset-right)); bottom: max(1.5rem, env(safe-area-inset-bottom)); z-index: 2;
       display: inline-grid; grid-auto-flow: column; align-items: center; gap: .55rem; min-height: 2.65rem; padding: .65rem 1.05rem; border: 0;
-      border-radius: 99px; background: var(--accent); color: var(--accent-ink); box-shadow: 0 4px 18px rgba(0,0,0,.18);
+      border-radius: 99px; background: var(--highlight); color: var(--accent-ink); box-shadow: 0 4px 18px rgba(0,0,0,.18);
       font-size: .7rem; font-weight: 600; letter-spacing: .065em; text-transform: uppercase;
     }
     .message-button:hover { transform: translateY(-2px); }
@@ -338,18 +594,16 @@
     .lightbox { border: 1px solid var(--line); border-radius: .7rem; width: max-content; max-width: min(52rem, 94vw); }
     .lightbox-head { padding: .55rem .8rem .55rem 1rem; }
     .lightbox-title { font-size: 1.05rem; }
+    .lightbox-actions { display: flex; align-items: center; gap: .6rem; flex-shrink: 0; }
     .lightbox img { display: block; width: auto; max-width: 100%; height: auto; max-height: 72vh; object-fit: contain; margin: auto; }
     .lightbox figcaption { padding: .7rem 1rem; font-size: .85rem; }
     .section-label + .text-link { margin-block: -.3rem; }
-    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
     @media (max-width: 63.99rem) {
       html { scroll-padding-top: 4.8rem; }
       .sidebar { position: sticky; top: 0; bottom: auto; left: auto; width: 100%; height: auto; overflow: visible;
         padding: .46rem 1rem; border-right: 0; border-bottom: 1px solid var(--line); }
       .top-row { display: flex; align-items: center; justify-content: space-between; gap: .6rem; }
-      .brand-mark { width: 2.05rem; height: 2.05rem; }
       .brand-name { font-size: 1rem; }
-      .brand-role { font-size: .62rem; margin-top: .12rem; }
       .mobile-tools { display: flex; align-items: center; gap: .1rem; }
       .menu-content { display: none; position: absolute; left: 0; right: 0; top: 100%; max-height: 75vh; overflow: auto;
         padding: .4rem 1rem .65rem; background: var(--rail); border-bottom: 1px solid var(--line); box-shadow: 0 .8rem 1rem rgba(0,0,0,.10); }
@@ -372,7 +626,9 @@
       .portrait { width: 4.25rem; height: 4.25rem; }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .button, .entry, .message-button, .navigation a, .icon-btn, .gallery-tile { transition: background-color .16s, border-color .16s, transform .16s; }
+      .button, .entry, .message-button, .navigation a, .icon-btn, .gallery-tile, .pill {
+        transition: background-color .16s, border-color .16s, color .16s, transform .16s;
+      }
       .drawer[open] { animation: enter-drawer .2s ease-out; }
       @keyframes enter-drawer { from { transform: translateX(1.5rem); opacity: .4; } to { transform: none; opacity: 1; } }
     }
@@ -380,12 +636,12 @@
 </head>
 <body>
   <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-    <symbol id="i-folio" viewBox="0 0 24 24"><path d="M4 5.5h6l2.4 2.6H20v11H4z"/><path d="M7 3.7h6l2.2 2.4H20M7.5 12h6m-6 3h4"/></symbol>
     <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.7 20c.6-4.5 3.3-7 7.3-7s6.7 2.5 7.3 7"/></symbol>
     <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
     <symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></symbol>
     <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V5m-6 6 6-6 6 6"/></symbol>
     <symbol id="i-out" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="i-enlarge" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
@@ -397,16 +653,15 @@
     <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.3" cy="9" r="1.3"/><path d="m4 17 4.7-4.7 3 2.7 3.7-4 5.6 6"/></symbol>
     <symbol id="i-message" viewBox="0 0 24 24"><path d="M3.5 4.5h17v12.8h-9L6 21v-3.7H3.5z"/><path d="M7.5 9h9m-9 3.5h6"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7.5 7-5 5 5 5m9-10 5 5-5 5M14 4l-4 16"/></symbol>
-    <symbol id="i-link" viewBox="0 0 24 24"><path d="m10 14 4-4m-1-3 2-2a4 4 0 0 1 6 6l-3 3a4 4 0 0 1-5.5.2M11 17l-2 2a4 4 0 1 1-6-6l3-3a4 4 0 0 1 5.5-.2"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M8.5 21v-3.5a3 3 0 0 1 .8-2.2C6.1 15 3.5 13.7 3.5 9.5c0-1.2.4-2.3 1.2-3.2a4.5 4.5 0 0 1 .1-3.1s1-.3 3.4 1.2a13 13 0 0 1 7.6 0c2.4-1.5 3.4-1.2 3.4-1.2a4.5 4.5 0 0 1 .1 3.1c.8.9 1.2 2 1.2 3.2 0 4.2-2.6 5.5-5.8 5.8a3 3 0 0 1 .8 2.2V21M8.5 18.5c-3.5 1-4.1-2-6-2.5"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10.5v6m0-9v.1m4 8.9v-6m0 2.5a2.5 2.5 0 0 1 5 0v3.5"/></symbol>
   </svg>
   <a class="skip button" href="#main">Skip to content</a>
 
   <header class="sidebar" id="sidebar">
     <div class="top-row">
-      <a class="brand" href="#home" aria-label="Portfolio home">
-        <span class="brand-mark"><svg class="icon" aria-hidden="true"><use href="#i-folio"/></svg></span>
-        <span class="brand-text"><span class="brand-name" id="brand-name">Your name</span><span class="brand-role">IT portfolio</span></span>
+      <a class="brand" href="#home">
+        <span class="brand-name" id="brand-name">Your name</span>
       </a>
       <div class="mobile-tools">
         <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch to light theme">
@@ -463,10 +718,15 @@
         <section class="section" aria-labelledby="cert-label">
           <div class="section-head"><h2 class="section-label" id="cert-label"><span class="num">05</span> — Certificates</h2>
             <a class="text-link" href="#certificates" aria-label="View all certificates">View all<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></div>
-          <div id="home-certificates" class="stack"></div>
+          <div id="home-certificates" class="certificate-groups"></div>
         </section>
-        <section class="section" aria-labelledby="activity-label">
-          <div class="section-head"><h2 class="section-label" id="activity-label"><span class="num">06</span> — GitHub activity</h2></div>
+        <section class="section" aria-labelledby="badges-label">
+          <div class="section-head"><h2 class="section-label" id="badges-label"><span class="num">06</span> — Badges</h2>
+            <a class="text-link" id="all-badges" href="#badges" aria-label="View all badges" hidden>View all<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></div>
+          <div id="home-badges" class="stack"></div>
+        </section>
+        <section class="section" id="github-activity" aria-labelledby="activity-label" hidden>
+          <div class="section-head"><h2 class="section-label" id="activity-label"><span class="num">07</span> — GitHub activity</h2></div>
           <div class="calendar">
             <div class="calendar-top"><p class="card-title">Contributions</p>
               <label class="mini-label">Year <select class="year-select" id="activity-year"></select></label></div>
@@ -474,16 +734,16 @@
             <div class="calendar-foot"><p id="activity-summary" aria-live="polite"></p><span id="activity-profile"></span></div>
           </div>
         </section>
-        <section class="section" aria-labelledby="writing-label">
+        <section class="section" id="writing-section" aria-labelledby="writing-label" hidden>
           <div class="section-head"><h2 class="section-label" id="writing-label"><span class="num">07</span> — Writing</h2>
             <a class="text-link" href="#writing" aria-label="View all writing">View all<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></div>
           <div id="home-posts" class="stack"></div>
         </section>
         <section class="section" id="contact" aria-labelledby="socials-label">
           <div class="section-head"><h2 class="section-label" id="socials-label"><span class="num">08</span> — Elsewhere</h2></div>
-          <div id="socials" class="socials"></div>
+          <ul id="socials" class="socials" role="list"></ul>
         </section>
-        <section class="section" aria-labelledby="gallery-label">
+        <section class="section" id="gallery-section" aria-labelledby="gallery-label" hidden>
           <div class="section-head"><h2 class="section-label" id="gallery-label"><span class="num">09</span> — Gallery</h2>
             <a class="text-link" href="#gallery" aria-label="View full gallery">View all<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a></div>
           <div id="home-gallery" class="gallery-grid"></div>
@@ -519,7 +779,8 @@
   </dialog>
   <dialog class="lightbox" id="photo-viewer" aria-labelledby="lightbox-title">
     <div class="lightbox-head"><h2 class="lightbox-title" id="lightbox-title">Gallery image</h2>
-      <button type="button" class="icon-btn" data-close aria-label="Close image viewer" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+      <div class="lightbox-actions"><a class="text-link" id="lightbox-download" download hidden>PDF</a>
+        <button type="button" class="icon-btn" data-close aria-label="Close image viewer" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div></div>
     <figure><img id="lightbox-image" alt=""><figcaption id="lightbox-caption" hidden></figcaption></figure>
   </dialog>
   <script>
@@ -548,7 +809,7 @@
       return svg;
     }
 
-    // Supports ordinary https links and local files such as assets/certificates/course.pdf.
+    // Supports ordinary https links and local files such as assets/certificates/data-analyst/course.pdf.
     function fileOrWeb(value) {
       if (typeof value !== "string") return "";
       const path = value.trim();
@@ -592,7 +853,7 @@
     const owner = portfolio.name.trim();
     const brand = portfolio.shortName.trim() || owner;
     const recipient = emailAddress(portfolio.email);
-    if (brand) byId("brand-name").textContent = brand;
+    if (owner || brand) byId("brand-name").textContent = owner || brand;
     if (owner) {
       byId("name").textContent = owner;
       byId("footer-name").textContent = owner + " · Portfolio";
@@ -602,9 +863,19 @@
     if (portfolio.initials) byId("portrait").textContent = portfolio.initials;
     fillImage(byId("portrait"), portfolio.photo, owner ? "Portrait of " + owner : "Profile photo", true);
 
+    const showWriting = portfolio.posts.length > 0;
+    const galleryEntries = portfolio.gallery.filter(item => fileOrWeb(item.image));
+    const activitySection = byId("github-activity");
+    activitySection.hidden = !portfolio.showGitHubActivity;
+    byId("writing-section").hidden = !showWriting;
+    byId("gallery-section").hidden = !galleryEntries.length;
+    document.querySelectorAll("#home-view > .section:not([hidden]) .section-label .num")
+      .forEach((number, index) => { number.textContent = String(index + 1).padStart(2, "0"); });
+
     const pageNames = {
-      home: "Home", projects: "Projects", certificates: "Certificates",
-      resume: "Résumé", writing: "Writing", gallery: "Gallery"
+      home: "Home", projects: "Projects", certificates: "Certificates", badges: "Badges", resume: "Résumé",
+      ...(showWriting ? { writing: "Writing" } : {}),
+      ...(galleryEntries.length ? { gallery: "Gallery" } : {})
     };
     for (const [page, label] of Object.entries(pageNames)) {
       const item = link(label, "#" + page, "");
@@ -620,6 +891,9 @@
       certificates: {
         icon: "cert", title: "Certificate title", description: "Issuing organization · Date earned"
       },
+      badges: {
+        icon: "cert", title: "Badge", empty: "No badges added yet."
+      },
       posts: {
         icon: "pen", title: "Article title", description: "A short summary of your article."
       }
@@ -627,8 +901,24 @@
 
     function makeEntry(type, entry) {
       const spec = entryTypes[type];
+      if (type === "certificates" && fileOrWeb(entry?.image)) {
+        const card = el("button", "entry certificate-entry");
+        card.type = "button";
+        card.setAttribute("aria-haspopup", "dialog");
+        const thumb = el("span", "thumb");
+        thumb.append(icon(spec.icon));
+        fillImage(thumb, entry.image, "");
+        const body = el("span", "entry-main");
+        body.append(el("span", "card-title", entry.title || spec.title));
+        if (entry.meta) body.append(el("span", "certificate-meta", entry.meta));
+        if (entry.description) body.append(el("span", "certificate-meta", entry.description));
+        card.append(thumb, body, icon("enlarge"));
+        card.addEventListener("click", () => openViewer(entry, card, entry.title || spec.title, fileOrWeb(entry.url)));
+        return card;
+      }
       const href = fileOrWeb(entry?.url);
       const card = el(href ? "a" : "article", "entry");
+      if (type === "badges") card.classList.add("badge-entry");
       if (href) card.href = href;
       const thumb = el("span", "thumb");
       thumb.append(icon(spec.icon));
@@ -660,11 +950,50 @@
 
     function fillEntries(target, type, limit) {
       const entries = portfolio[type];
+      const empty = entryTypes[type].empty;
+      if (!entries.length && empty) {
+        setChildren(target, el("p", "empty-state", empty));
+        return;
+      }
       const visible = limit ? entries.slice(0, limit) : entries;
       setChildren(target, ...(visible.length ? visible : [null]).map(entry => makeEntry(type, entry)));
     }
 
-    for (const type of Object.keys(entryTypes)) fillEntries(byId("home-" + type), type, 2);
+    function fillCertificates(target, limit) {
+      const groups = new Map([
+        ["cybersecurity", "Cybersecurity"],
+        ["data-analyst", "Data Analyst"],
+        ["programming", "Programming"]
+      ]);
+      const entriesByCategory = new Map([...groups.values()].map(category => [category, []]));
+      for (const entry of portfolio.certificates) {
+        const path = fileOrWeb(entry.url) || fileOrWeb(entry.image);
+        const folder = /^assets\/certificates\/([^/]+)\//.exec(path)?.[1];
+        const category = groups.get(folder) || entry.category || "Data Analyst";
+        entriesByCategory.get(category)?.push(entry);
+      }
+      const sections = [...entriesByCategory].map(([category, entries]) => {
+        const visible = limit ? entries.slice(0, limit) : entries;
+        const section = el("section");
+        section.append(el("h3", "certificate-group-title", category));
+        if (visible.length) {
+          const cards = el("div", "stack");
+          cards.append(...visible.map(entry => makeEntry("certificates", entry)));
+          section.append(cards);
+        } else {
+          section.append(el("p", "empty-state", "No certificates added yet."));
+        }
+        return section;
+      });
+      setChildren(target, ...sections);
+    }
+
+    fillEntries(byId("home-projects"), "projects", 2);
+    if (showWriting) fillEntries(byId("home-posts"), "posts", 2);
+    fillCertificates(byId("home-certificates"), 1);
+    const homeBadgeLimit = 2;
+    fillEntries(byId("home-badges"), "badges", homeBadgeLimit);
+    byId("all-badges").hidden = portfolio.badges.length <= homeBadgeLimit;
 
     const skillSlots = ["Language", "Framework", "Tool"];
     portfolio.skills.forEach((group, index) => {
@@ -693,30 +1022,48 @@
     } else {
       experienceList.append(milestone("Role or experience", "Organization · Dates"));
     }
-    experienceList.append(milestone("Education", portfolio.education || "Program · Institution"));
+    const education = Array.isArray(portfolio.education)
+      ? portfolio.education
+      : [{ title: "Education", meta: portfolio.education || "Program · Institution" }];
+    for (const item of education) experienceList.append(milestone(item.title, item.meta, item.description));
 
+    const githubProfile = fileOrWeb(portfolio.github);
     const socialItems = [
-      { label: "GitHub", symbol: "code", href: fileOrWeb(portfolio.github) },
-      { label: "LinkedIn", symbol: "link", href: fileOrWeb(portfolio.linkedin) },
-      { label: "Email", symbol: "mail", href: recipient ? "mailto:" + recipient : "" }
+      { label: "GitHub", symbol: "github", href: githubProfile },
+      { label: "LinkedIn", symbol: "linkedin", href: fileOrWeb(portfolio.linkedin) },
+      { label: "Credly", symbol: "cert", href: fileOrWeb(portfolio.credly) },
+      { label: recipient, symbol: "mail", href: recipient ? "mailto:" + recipient : "" }
     ];
     for (const { label, symbol, href } of socialItems) {
-      const item = href ? link(label, href, "button") : el("span", "social-slot", label);
-      item.prepend(icon(symbol));
+      if (!href) continue;
+      const item = el("li");
+      const socialLink = link("", href, "social-link");
+      const text = el("span", "social-link-label", label);
+      text.append(icon("out"));
+      socialLink.append(icon(symbol), text);
+      item.append(socialLink);
       byId("socials").append(item);
     }
 
-    const dates = Object.entries(portfolio.activity).filter(([key, count]) =>
-      /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(key) &&
-      new Date(key + "T00:00:00Z").toISOString().slice(0, 10) === key &&
-      Number.isInteger(count) && count >= 0
-    );
+    function isContribution(date, count) {
+      return typeof date === "string" &&
+        /^\d{4}-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(date) &&
+        new Date(date + "T00:00:00Z").toISOString().slice(0, 10) === date &&
+        Number.isInteger(count) && count >= 0;
+    }
+
+    const dates = Object.entries(portfolio.activity).filter(([date, count]) => isContribution(date, count));
     const counts = new Map(dates);
+    const githubUsername = /^https?:\/\/(?:www\.)?github\.com\/([a-z\d-]+)\/?(?:[?#].*)?$/i.exec(githubProfile)?.[1];
     const currentYear = new Date().getFullYear();
-    const years = [...new Set([currentYear, currentYear - 1, ...dates.map(([date]) => Number(date.slice(0, 4)))])].sort((a, b) => b - a);
+    const recentYears = [currentYear, currentYear - 1];
+    const years = [...new Set([...recentYears, ...dates.map(([date]) => Number(date.slice(0, 4)))])].sort((a, b) => b - a);
+    const liveYears = new Set();
     const yearSelect = byId("activity-year");
+    const activitySummary = byId("activity-summary");
+    let loadingActivity = Boolean(githubUsername);
     for (const year of years) yearSelect.add(new Option(String(year), String(year)));
-    yearSelect.value = String(dates.length ? Math.max(...dates.map(([date]) => Number(date.slice(0, 4)))) : currentYear);
+    yearSelect.value = String(currentYear);
 
     function showYear() {
       const year = Number(yearSelect.value);
@@ -740,13 +1087,49 @@
         grid.append(cell);
       }
       setChildren(byId("heatmap"), grid);
-      byId("activity-summary").textContent = recordedDays
-        ? total + (total === 1 ? " contribution" : " contributions") + " recorded for " + year + "."
-        : "Activity data has not been added for " + year + ".";
+      if (recordedDays) {
+        const totalLabel = total.toLocaleString() + (total === 1 ? " contribution" : " contributions") + " in " + year;
+        activitySummary.textContent = totalLabel + (liveYears.has(year) ? "." : " in the saved snapshot.");
+      } else if (loadingActivity) {
+        activitySummary.textContent = "Loading GitHub activity…";
+      } else {
+        activitySummary.textContent = "GitHub activity is unavailable for " + year + ".";
+      }
     }
-    showYear();
-    yearSelect.addEventListener("change", showYear);
-    if (socialItems[0].href) byId("activity-profile").append(link("GitHub profile", socialItems[0].href, "text-link", "out"));
+
+    async function refreshActivity() {
+      const url = new URL("https://github-contributions-api.jogruber.de/v4/" + encodeURIComponent(githubUsername));
+      for (const year of recentYears) url.searchParams.append("y", String(year));
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 10000);
+      try {
+        const response = await fetch(url, { signal: controller.signal, credentials: "omit", referrerPolicy: "no-referrer" });
+        if (!response.ok) throw new Error("GitHub activity request failed.");
+        const { contributions } = await response.json();
+        if (!Array.isArray(contributions)) throw new Error("GitHub activity response was invalid.");
+
+        const entries = contributions.filter(entry => isContribution(entry?.date, entry?.count) &&
+          recentYears.includes(Number(entry.date.slice(0, 4))));
+        for (const { date } of entries) liveYears.add(Number(date.slice(0, 4)));
+        for (const date of counts.keys()) {
+          if (liveYears.has(Number(date.slice(0, 4)))) counts.delete(date);
+        }
+        for (const { date, count } of entries) counts.set(date, count);
+      } catch {
+        // The saved snapshot remains available when the feed cannot be reached.
+      } finally {
+        clearTimeout(timeout);
+        loadingActivity = false;
+        showYear();
+      }
+    }
+
+    if (!activitySection.hidden) {
+      showYear();
+      yearSelect.addEventListener("change", showYear);
+      if (githubProfile) byId("activity-profile").append(link("GitHub profile", githubProfile, "text-link", "out"));
+      if (githubUsername) refreshActivity();
+    }
 
     let returnFocus = null;
     function openDialog(dialog, trigger) {
@@ -755,9 +1138,14 @@
       document.body.classList.add("modal-open");
     }
 
-    function openViewer(entry, trigger) {
+    function openViewer(entry, trigger, title = "Gallery image", pdf = "") {
       const photo = byId("lightbox-image");
-      photo.alt = entry.imageAlt || entry.caption || "Gallery image";
+      const download = byId("lightbox-download");
+      byId("lightbox-title").textContent = title;
+      download.hidden = !pdf;
+      if (pdf) download.href = pdf;
+      else download.removeAttribute("href");
+      photo.alt = entry.imageAlt || entry.caption || title;
       photo.src = fileOrWeb(entry.image);
       byId("lightbox-caption").textContent = entry.caption || "";
       byId("lightbox-caption").hidden = !entry.caption;
@@ -765,19 +1153,8 @@
     }
 
     function fillGallery(target, limit) {
-      const entries = portfolio.gallery.filter(item => fileOrWeb(item.image));
       setChildren(target);
-      if (!entries.length) {
-        for (let i = 0; i < 3; i++) {
-          const tile = el("div", "gallery-tile");
-          tile.append(icon("image"));
-          tile.setAttribute("aria-hidden", "true");
-          target.append(tile);
-        }
-        target.append(el("p", "sr-only", "Gallery image placeholders."));
-        return;
-      }
-      for (const entry of (limit ? entries.slice(0, limit) : entries)) {
+      for (const entry of (limit ? galleryEntries.slice(0, limit) : galleryEntries)) {
         const figure = el("figure");
         const tile = el("button", "gallery-tile");
         tile.type = "button";
@@ -791,26 +1168,23 @@
         target.append(figure);
       }
     }
-    fillGallery(byId("home-gallery"), 3);
+    if (galleryEntries.length) fillGallery(byId("home-gallery"), 3);
 
     function resumeView() {
-      const block = el("div");
       const href = fileOrWeb(portfolio.resume);
-      const card = el("article", "entry");
-      const thumb = el("span", "thumb");
-      thumb.append(icon("doc"));
-      const body = el("div", "entry-main");
-      body.append(el("h2", "card-title", owner ? owner + " · Résumé" : "Résumé document"));
+      const card = el("article", "entry resume-entry");
+      const heading = el("div", "resume-head");
+      heading.append(el("h2", "card-title", owner || "Résumé document"));
+      card.append(heading);
       if (href) {
-        const actions = el("div", "actions");
-        actions.append(link("Open résumé", href, "button solid", "out"));
-        body.append(actions);
+        heading.append(link("Open PDF", href, "button solid", "out"));
+        const preview = el("figure", "resume-preview");
+        fillImage(preview, portfolio.resumePreview, "Résumé preview, page 1", true);
+        card.append(preview);
       } else {
-        body.append(el("p", "", "Your résumé PDF will appear here."));
+        card.append(el("p", "", "Your résumé PDF will appear here."));
       }
-      card.append(thumb, body);
-      block.append(card);
-      return block;
+      return card;
     }
 
     function setMenu(open) {
@@ -846,9 +1220,10 @@
       if (!home && page !== activePage) {
         byId("page-heading").textContent = pageNames[page];
         const content = byId("archive-content");
-        content.className = page === "gallery" ? "gallery-grid" : "stack";
+        content.className = page === "gallery" ? "gallery-grid" : page === "certificates" ? "certificate-groups" : "stack";
         if (page === "resume") setChildren(content, resumeView());
         else if (page === "gallery") fillGallery(content);
+        else if (page === "certificates") fillCertificates(content);
         else fillEntries(content, page === "writing" ? "posts" : page);
       }
       activePage = page;
