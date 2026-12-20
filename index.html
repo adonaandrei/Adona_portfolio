@@ -49,6 +49,7 @@
       projects: [
         {
           title: "Online Payment Fraud Analysis",
+          icon: "shield-alert",
           meta: "2026",
           description: "Profiled 590,540 payments, validated a PostgreSQL join to preserve one row per payment, and built a two-page Power BI report. In an eight-week backtest, product-relative ranking surfaced 55 fraud cases versus 15 at the same review capacity. Product C had the highest reference-period fraud rate at 11.29%.",
           tags: ["Python", "pandas", "PostgreSQL", "Power BI"],
@@ -63,6 +64,8 @@
         },
         {
           title: "Online Book Ordering, Sales and Inventory Management System",
+          image: "assets/projects/online-book-ordering.jpg",
+          imageAlt: "Illustration of books, a laptop, and a bookshop",
           meta: "2025",
           description: "Designed a five-entity MySQL database and documented the system with data and process diagrams. Implemented data validation and database operations across four user roles, then built a PHP reporting module with a JSON API for orders and sales by date and payment method.",
           tags: ["PHP", "MySQL", "Database design", "JSON API"],
@@ -460,7 +463,7 @@
     }
     .name { font-size: clamp(1.65rem, 3vw, 2.05rem); }
     .role { margin-top: .24rem; color: var(--muted); font-size: .88rem; }
-    .bio { max-width: 62ch; white-space: pre-line; }
+    .bio { max-width: 62ch; font-size: .9rem; white-space: pre-line; }
     .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; margin-top: 1.1rem; }
     .button {
       display: inline-grid; grid-auto-flow: column; align-items: center; justify-content: center; gap: .53rem; min-height: 2.38rem; padding: .45rem .84rem;
@@ -495,7 +498,10 @@
       color: var(--body); background: var(--panel); border: 1px solid var(--line); border-radius: .66rem;
     }
     .resume-entry { display: block; }
-    .resume-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; }
+    .resume-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .75rem; }
+    .resume-head .button {
+      background: transparent; font: 500 .7rem/1.4 var(--mono); letter-spacing: .095em; text-transform: uppercase;
+    }
     .resume-preview:not(:empty) { margin-top: 1rem; }
     .resume-preview img { display: block; width: 100%; height: auto; border-radius: .35rem; }
     a.entry:hover, button.entry:hover, a.gallery-tile:hover, button.gallery-tile:hover { border-color: var(--interaction-accent); background: var(--hover); }
@@ -647,7 +653,8 @@
     <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
     <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14a8.5 8.5 0 0 1-10-10A8.6 8.6 0 1 0 20 14Z"/></symbol>
     <symbol id="i-doc" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5z"/><path d="M14 3v6h5M8.5 13H16m-7.5 3.5h5"/></symbol>
-    <symbol id="i-project" viewBox="0 0 24 24"><rect x="2.5" y="4.4" width="19" height="15.2" rx="2"/><path d="M3 9h18m-14.8-2.2h.1m2.8 0h.1M9 12l-2 2 2 2m6-4 2 2-2 2"/></symbol>
+    <symbol id="i-project" viewBox="0 0 24 24"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"/><polyline points="16 17 22 17 22 11"/></symbol>
+    <symbol id="i-shield-alert" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
     <symbol id="i-cert" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="m8.5 13.3-1.2 7 4.7-2.5 4.7 2.5-1.2-7"/></symbol>
     <symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 4.5-1 12-12-3.5-3.5-12 12zM15 5.5 18.5 9"/></symbol>
     <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.3" cy="9" r="1.3"/><path d="m4 17 4.7-4.7 3 2.7 3.7-4 5.6 6"/></symbol>
@@ -921,7 +928,7 @@
       if (type === "badges") card.classList.add("badge-entry");
       if (href) card.href = href;
       const thumb = el("span", "thumb");
-      thumb.append(icon(spec.icon));
+      thumb.append(icon(entry?.icon || spec.icon));
       fillImage(thumb, entry?.image, entry?.imageAlt);
       const body = el("div", "entry-main");
       body.append(el("h3", "card-title", entry?.title || spec.title));
@@ -1174,10 +1181,9 @@
       const href = fileOrWeb(portfolio.resume);
       const card = el("article", "entry resume-entry");
       const heading = el("div", "resume-head");
-      heading.append(el("h2", "card-title", owner || "Résumé document"));
       card.append(heading);
       if (href) {
-        heading.append(link("Open PDF", href, "button solid", "out"));
+        heading.append(link("Open PDF", href, "button", "out"));
         const preview = el("figure", "resume-preview");
         fillImage(preview, portfolio.resumePreview, "Résumé preview, page 1", true);
         card.append(preview);
